@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T07:24:55+00:00",
+  "generated_at": "2026-11-29T16:55:53+00:00",
   "totals": {
-    "total": 314,
-    "new": 22,
-    "posted": 260,
+    "total": 322,
+    "new": 27,
+    "posted": 263,
     "blocked": 32,
     "companies": 83
   },
@@ -12,8 +12,8 @@
     "mode": "auto",
     "max": 7
   },
-  "added_30d": 131,
-  "published_30d": 102,
+  "added_30d": 139,
+  "published_30d": 105,
   "series": [
     {
       "date": "2026-10-31",
@@ -191,9 +191,9 @@
     },
     {
       "date": "2026-11-29",
-      "added": 0,
-      "published": 1,
-      "width": null
+      "added": 8,
+      "published": 4,
+      "width": 1
     }
   ],
   "companies": [
@@ -231,7 +231,7 @@
       "size": "XL",
       "owner": "Частная, миноритарий EQT",
       "site": "ottobock.com",
-      "news_count": 28,
+      "news_count": 29,
       "story_count": 7
     },
     {
@@ -301,7 +301,7 @@
       "size": "L",
       "owner": "Частная",
       "site": "proteor.com",
-      "news_count": 2,
+      "news_count": 3,
       "story_count": 5
     },
     {
@@ -649,7 +649,7 @@
       "size": "M",
       "owner": "Частная",
       "site": "oymotion.com",
-      "news_count": 5,
+      "news_count": 6,
       "story_count": 4
     },
     {
@@ -800,7 +800,7 @@
       "size": "M",
       "owner": "Частная (VC)",
       "site": "wandercraft.eu",
-      "news_count": 8,
+      "news_count": 9,
       "story_count": 6
     },
     {
@@ -915,7 +915,7 @@
       "size": "L",
       "owner": "Частная",
       "site": "neuralink.com",
-      "news_count": 7,
+      "news_count": 8,
       "story_count": 6
     },
     {
@@ -1301,7 +1301,7 @@
       "size": "M",
       "owner": "Частная (АО)",
       "site": "cito-pro.ru",
-      "news_count": 3,
+      "news_count": 4,
       "story_count": 3
     },
     {
@@ -1385,7 +1385,7 @@
       "size": "M",
       "owner": "Частная",
       "site": "armed.ru",
-      "news_count": 1,
+      "news_count": 2,
       "story_count": 3
     },
     {
@@ -1567,7 +1567,7 @@
       "size": "M",
       "owner": "Частная (инвесторы Фонд НТИ, фонд «Восход», частные инвесторы; резидент Сколково)",
       "site": "neiry.ru",
-      "news_count": 5,
+      "news_count": 6,
       "story_count": 5
     },
     {
@@ -1638,12 +1638,28 @@
       "url": "https://www.saudirehabexpo.com/"
     },
     {
+      "date": "2026-11-28",
+      "company": "ЦИТО",
+      "title": "В Архангельской области рассказали о центре протезирования, созданном при участии ЦИТО",
+      "status": "posted",
+      "region": "RU",
+      "url": "https://subnews.ru/politics/28-11-2026/putin-obsudil-s-gubernatorom-tsybulskim-protezirovanie-veteranov-i-turizm-v-arkhangelskoy-oblasti/"
+    },
+    {
       "date": "2026-11-27",
       "company": "Нейри",
       "title": "«Нейри» сообщила об установке нейроимпланта пациентке с депрессией",
       "status": "posted",
       "region": "RU",
       "url": "https://naukatv.ru/news/v_rossii_vpervye_ustanovili_implant_v_mozg_dlya_borby_s_tyazheloj_depressiej"
+    },
+    {
+      "date": "2026-11-27",
+      "company": "Neiry",
+      "title": "Neiry сообщила об установке нейроимпланта пациентке с тяжёлой депрессией",
+      "status": "posted",
+      "region": "RU",
+      "url": "https://pharmmedprom.ru/news/rossijskie-vrachi-vpervye-vzhivili-nejroimplant-dlya-lecheniya-tyazheloj-depressii/"
     },
     {
       "date": "2026-11-26",
@@ -1702,12 +1718,44 @@
       "url": "https://news-irkutsk.ru/sport/2026/11/25/108320.html"
     },
     {
+      "date": "2026-11-25",
+      "company": "PROTEOR",
+      "title": "PROTEOR представила цифровые решения на выставке в Мадриде",
+      "status": "posted",
+      "region": "world",
+      "url": "https://fr.linkedin.com/posts/proteor_proteor-weareproteor-congres-activity-7531308868665139200-Sx6L"
+    },
+    {
       "date": "2026-11-24",
       "company": "Сколиолоджик",
       "title": "«Сколиолоджик» открыл клинику в Хабаровске",
       "status": "new",
       "region": "RU",
       "url": "https://acspb.ru/index.php/news3/skoliolodzhik-otkryl-pervuyu-kliniku-na-dalnem-vostoke"
+    },
+    {
+      "date": "2026-11-24",
+      "company": "Ottobock",
+      "title": "Ottobock представила итоги обсуждения нейромодуляции в реабилитации",
+      "status": "new",
+      "region": "world",
+      "url": "https://corporate.ottobock.com/en/media/newsroom/from-evidence-to-everyday-practice-new-perspectives-in-neurorehabilitation"
+    },
+    {
+      "date": "2026-11-24",
+      "company": "Wandercraft",
+      "title": "Wandercraft представила вебинар об экзоскелете Eve",
+      "status": "new",
+      "region": "world",
+      "url": "https://www.resna.org/Events/Events-Calendar/tech-tuesday-with-wandercraft-2"
+    },
+    {
+      "date": "2026-11-24",
+      "company": "АРМЕД",
+      "title": "АРМЕД получил премию в категории «Инклюзивная среда»",
+      "status": "new",
+      "region": "RU",
+      "url": "https://www.armed.ru/news/armed-vtoroy-god-podryad-stanovitsya-laureatom-premii-brend-goda-v-rossii-v-kategorii-inklyuzivnaya"
     },
     {
       "date": "2026-11-23",
@@ -1748,6 +1796,22 @@
       "status": "new",
       "region": "world",
       "url": "https://www.research.va.gov/programs/tech_transfer/whats_new.cfm"
+    },
+    {
+      "date": "2026-11-23",
+      "company": "OYMotion",
+      "title": "OYMotion привлекла финансирование в раунде серии D",
+      "status": "new",
+      "region": "world",
+      "url": "https://maxbc.com/en/startups/oymotion"
+    },
+    {
+      "date": "2026-11-23",
+      "company": "Neuralink",
+      "title": "Участник исследования Neuralink продемонстрировал управление видеоигрой с помощью импланта",
+      "status": "new",
+      "region": "world",
+      "url": "https://www.youtube.com/watch?v=05EgtB4L8x4"
     },
     {
       "date": "2026-11-22",
@@ -4955,11 +5019,11 @@
       "posts": [
         {
           "text": "Разбираем Hocoma — швейцарского лидера реабилитационной робототехники. Компания основана в 2000 году в Volketswil (кантон Цюрих) её создателем и CEO доктором Гери Коломбо. Специализация — роботизированные и сенсорные системы для функциональной терапии движения. Вывод для отрасли: Hocoma — один из старейших профильных игроков рынка роботизированной реабилитации, задавший стандарты ещё до нынешней волны экзоскелетов.",
-          "status": "new"
+          "status": "posted"
         },
         {
           "text": "Продуктовая линейка. Lokomat — роботизированный ортез для интенсивной тренировки ходьбы, мировой лидер сегмента (юбилейный 1000-й аппарат передан в Швейцарский центр параплегии). Дополняют его Armeo (терапия верхних конечностей), Erigo (ранняя мобилизация и вертикализация) и Valedo (терапия боли в пояснице). Вывод для отрасли: покрытие всего цикла восстановления — от ранней мобилизации в реанимации до тренировки походки и работы с рукой — делает Hocoma системным поставщиком для реабилитационных клиник.",
-          "status": "new"
+          "status": "posted"
         },
         {
           "text": "Владение и структура. Hocoma входит в группу DIH, образованную слиянием швейцарской Hocoma (робототехника для реабилитации) и нидерландской Motek (VR-платформы для анализа и тренировки движения). Такой альянс объединяет силовую робототехнику и виртуальную реальность в единое терапевтическое решение. Вывод для отрасли: соединение роботизированной механики с VR-средой — способ повысить вовлечённость пациента и точность оценки прогресса.",
