@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-28T23:39:56+00:00",
+  "generated_at": "2026-11-29T07:24:55+00:00",
   "totals": {
     "total": 314,
-    "new": 23,
-    "posted": 259,
+    "new": 22,
+    "posted": 260,
     "blocked": 32,
     "companies": 83
   },
@@ -13,7 +13,7 @@
     "max": 7
   },
   "added_30d": 131,
-  "published_30d": 101,
+  "published_30d": 102,
   "series": [
     {
       "date": "2026-10-31",
@@ -192,7 +192,7 @@
     {
       "date": "2026-11-29",
       "added": 0,
-      "published": 0,
+      "published": 1,
       "width": null
     }
   ],
@@ -1697,7 +1697,7 @@
       "date": "2026-11-25",
       "company": "Салют Орто",
       "title": "Реабилитолог «Салют Орто» выступила на встрече для ветеранов в Иркутске",
-      "status": "new",
+      "status": "posted",
       "region": "RU",
       "url": "https://news-irkutsk.ru/sport/2026/11/25/108320.html"
     },
