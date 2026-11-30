@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30T00:12:42+00:00",
+  "generated_at": "2026-11-30T08:21:26+00:00",
   "totals": {
     "total": 322,
-    "new": 27,
-    "posted": 263,
+    "new": 26,
+    "posted": 264,
     "blocked": 32,
     "companies": 83
   },
@@ -13,7 +13,7 @@
     "max": 7
   },
   "added_30d": 137,
-  "published_30d": 103,
+  "published_30d": 104,
   "series": [
     {
       "date": "2026-11-01",
@@ -192,7 +192,7 @@
     {
       "date": "2026-11-30",
       "added": 0,
-      "published": 0,
+      "published": 1,
       "width": null
     }
   ],
@@ -1729,7 +1729,7 @@
       "date": "2026-11-24",
       "company": "Сколиолоджик",
       "title": "«Сколиолоджик» открыл клинику в Хабаровске",
-      "status": "new",
+      "status": "posted",
       "region": "RU",
       "url": "https://acspb.ru/index.php/news3/skoliolodzhik-otkryl-pervuyu-kliniku-na-dalnem-vostoke"
     },
