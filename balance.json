@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T16:02:27+00:00",
+  "generated_at": "2026-12-02T00:48:27+00:00",
   "totals": {
-    "total": 322,
-    "new": 21,
-    "posted": 268,
+    "total": 325,
+    "new": 23,
+    "posted": 269,
     "blocked": 33,
     "companies": 83
   },
@@ -12,15 +12,9 @@
     "mode": "auto",
     "max": 7
   },
-  "added_30d": 126,
-  "published_30d": 105,
+  "added_30d": 114,
+  "published_30d": 102,
   "series": [
-    {
-      "date": "2026-11-02",
-      "added": 15,
-      "published": 4,
-      "width": null
-    },
     {
       "date": "2026-11-03",
       "added": 8,
@@ -191,8 +185,14 @@
     },
     {
       "date": "2026-12-01",
+      "added": 3,
+      "published": 3,
+      "width": 1
+    },
+    {
+      "date": "2026-12-02",
       "added": 0,
-      "published": 2,
+      "published": 0,
       "width": null
     }
   ],
@@ -301,7 +301,7 @@
       "size": "L",
       "owner": "Частная",
       "site": "proteor.com",
-      "news_count": 3,
+      "news_count": 4,
       "story_count": 5
     },
     {
@@ -1144,7 +1144,7 @@
       "size": "S",
       "owner": "Частная",
       "site": "",
-      "news_count": 2,
+      "news_count": 3,
       "story_count": 5
     },
     {
@@ -1662,6 +1662,22 @@
       "url": "https://pharmmedprom.ru/news/rossijskie-vrachi-vpervye-vzhivili-nejroimplant-dlya-lecheniya-tyazheloj-depressii/"
     },
     {
+      "date": "2026-11-27",
+      "company": "МЕТИЗ",
+      "title": "МЕТИЗ анонсировал демонстрацию протезных технологий на фестивале в Екатеринбурге",
+      "status": "new",
+      "region": "RU",
+      "url": "https://t.me/metiz_impex/2390"
+    },
+    {
+      "date": "2026-11-27",
+      "company": "Нейроимпланты Элвис",
+      "title": "«Нейроимпланты Элвис» рассказала об испытаниях зрительного импланта на животных",
+      "status": "new",
+      "region": "RU",
+      "url": "https://telegram.me/s/neuronet_ic"
+    },
+    {
       "date": "2026-11-26",
       "company": "Össur",
       "title": "Össur участвует в Orto Medical Care 2026 в Мадриде",
@@ -1724,6 +1740,14 @@
       "status": "posted",
       "region": "world",
       "url": "https://fr.linkedin.com/posts/proteor_proteor-weareproteor-congres-activity-7531308868665139200-Sx6L"
+    },
+    {
+      "date": "2026-11-25",
+      "company": "PROTEOR",
+      "title": "PROTEOR рассказала об участии в конгрессе ISPO France",
+      "status": "new",
+      "region": "world",
+      "url": "https://proteor.com/proteor-at-ispo-france-2026/"
     },
     {
       "date": "2026-11-24",
@@ -1793,7 +1817,7 @@
       "date": "2026-11-23",
       "company": "Fillauer Motion Control, Inc.",
       "title": "Протез стопы Fillauer исследуют для оценки влияния на риск падений",
-      "status": "new",
+      "status": "posted",
       "region": "world",
       "url": "https://www.research.va.gov/programs/tech_transfer/whats_new.cfm"
     },
