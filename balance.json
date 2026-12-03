@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-02T13:51:56+00:00",
+  "generated_at": "2026-12-03T16:33:01+00:00",
   "totals": {
     "total": 325,
-    "new": 21,
-    "posted": 271,
-    "blocked": 33,
+    "new": 16,
+    "posted": 274,
+    "blocked": 35,
     "companies": 83
   },
   "width": {
@@ -12,15 +12,9 @@
     "mode": "auto",
     "max": 7
   },
-  "added_30d": 114,
-  "published_30d": 104,
+  "added_30d": 106,
+  "published_30d": 103,
   "series": [
-    {
-      "date": "2026-11-03",
-      "added": 8,
-      "published": 4,
-      "width": 3
-    },
     {
       "date": "2026-11-04",
       "added": 0,
@@ -191,6 +185,12 @@
     },
     {
       "date": "2026-12-02",
+      "added": 0,
+      "published": 3,
+      "width": null
+    },
+    {
+      "date": "2026-12-03",
       "added": 0,
       "published": 2,
       "width": null
@@ -1745,7 +1745,7 @@
       "date": "2026-11-25",
       "company": "PROTEOR",
       "title": "PROTEOR рассказала об участии в конгрессе ISPO France",
-      "status": "new",
+      "status": "blocked",
       "region": "world",
       "url": "https://proteor.com/proteor-at-ispo-france-2026/"
     },
@@ -1833,7 +1833,7 @@
       "date": "2026-11-23",
       "company": "Neuralink",
       "title": "Участник исследования Neuralink продемонстрировал управление видеоигрой с помощью импланта",
-      "status": "new",
+      "status": "posted",
       "region": "world",
       "url": "https://www.youtube.com/watch?v=05EgtB4L8x4"
     },
@@ -1849,7 +1849,7 @@
       "date": "2026-11-22",
       "company": "Neuralink",
       "title": "Участник испытания Neuralink управляет видеоигрой с помощью нейроинтерфейса",
-      "status": "new",
+      "status": "blocked",
       "region": "world",
       "url": "https://www.tomshardware.com/peripherals/wearable-tech/neuralink-trial-participant-ditches-mouth-stick-to-play-gta-6-with-his-mind-brain-computer-interface-maps-imagined-ring-finger-taps-and-hand-slides-to-a-playstation-5-controller"
     },
@@ -1873,7 +1873,7 @@
       "date": "2026-11-20",
       "company": "Caterwil",
       "title": "Caterwil представила компактную полноприводную коляску Ultra 4WD mini",
-      "status": "new",
+      "status": "posted",
       "region": "RU",
       "url": "https://caterwil.ru/blog/novosti/caterwil-ultra-4wd-mini-/"
     },
@@ -3217,7 +3217,7 @@
       "date": "2026-09-30",
       "company": "South Africa Mountain Rescue (WSAR) with exoskeleton vendor",
       "title": "Первое успешное применение экзоскелета при спасении в ЮАР",
-      "status": "new",
+      "status": "posted",
       "region": "world",
       "url": "https://iol.co.za/news/environment/2026-09-28-first-successful-use-of-exoskeleton-in-south-african-rescue"
     },
@@ -5081,11 +5081,11 @@
         },
         {
           "text": "Влияние на масштаб. Во II квартале 2024 года выручка Myomo составила 7,5 млн долларов (плюс 26% год к году), при этом продуктовая выручка выросла на 77% — за счёт большего числа отгруженных устройств и более высокой средней цены на фоне новых тарифов CMS. В квартал также вошёл финальный платёж по лицензии от партнёра по совместному предприятию в Китае. Вывод для отрасли: реимбурсмент-решение регулятора напрямую и быстро отражается в темпах роста выручки.",
-          "status": "new"
+          "status": "posted"
         },
         {
           "text": "Итог по Myomo. Компания (NYSE: MYO), выросшая из технологии MIT, построила бизнес вокруг одного узкоспециализированного устройства — миоэлектрического ортеза руки для пациентов с параличом верхней конечности. Ключевым драйвером стало включение MyoPro в тарифную сетку Medicare в 2024 году, давшее скачок продуктовой выручки. Вывод для отрасли: в носимой нейроортопедии судьбу продукта решает не только инженерия, но и статус в системе медицинского возмещения.",
-          "status": "new"
+          "status": "posted"
         }
       ]
     },
