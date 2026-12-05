@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-05T02:25:51+00:00",
+  "generated_at": "2026-12-05T13:18:41+00:00",
   "totals": {
-    "total": 329,
-    "new": 18,
-    "posted": 276,
-    "blocked": 35,
+    "total": 332,
+    "new": 19,
+    "posted": 277,
+    "blocked": 36,
     "companies": 83
   },
   "width": {
@@ -12,8 +12,8 @@
     "mode": "auto",
     "max": 7
   },
-  "added_30d": 104,
-  "published_30d": 97,
+  "added_30d": 107,
+  "published_30d": 98,
   "series": [
     {
       "date": "2026-11-06",
@@ -191,9 +191,9 @@
     },
     {
       "date": "2026-12-05",
-      "added": 0,
-      "published": 0,
-      "width": null
+      "added": 3,
+      "published": 1,
+      "width": 1
     }
   ],
   "companies": [
@@ -400,7 +400,7 @@
       "size": "S",
       "owner": "Частная (VC)",
       "site": "psyonic.io",
-      "news_count": 3,
+      "news_count": 4,
       "story_count": 6
     },
     {
@@ -915,7 +915,7 @@
       "size": "L",
       "owner": "Частная",
       "site": "neuralink.com",
-      "news_count": 9,
+      "news_count": 10,
       "story_count": 6
     },
     {
@@ -1567,7 +1567,7 @@
       "size": "M",
       "owner": "Частная (инвесторы Фонд НТИ, фонд «Восход», частные инвесторы; резидент Сколково)",
       "site": "neiry.ru",
-      "news_count": 6,
+      "news_count": 7,
       "story_count": 5
     },
     {
@@ -1630,6 +1630,14 @@
       "url": "https://sciforum.net/event/IOCPr2026"
     },
     {
+      "date": "2026-12-04",
+      "company": "Neuralink",
+      "title": "Участник испытания Neuralink рассказал о своём опыте",
+      "status": "new",
+      "region": "world",
+      "url": "https://www.youtube.com/watch?v=ugflD5MQjZQ"
+    },
+    {
       "date": "2026-12-03",
       "company": "Integrum AB",
       "title": "Integrum увеличила квартальную выручку на 46,7% и вышла на положительную EBITDA",
@@ -1646,6 +1654,22 @@
       "url": "https://www.saudirehabexpo.com/"
     },
     {
+      "date": "2026-12-02",
+      "company": "PSYONIC",
+      "title": "Основатель PSYONIC рассказал об опыте пользователей бионической кисти",
+      "status": "new",
+      "region": "world",
+      "url": "https://humanoidhomenews.com/psyonic-bionic-hand-teach-home-robots/"
+    },
+    {
+      "date": "2026-12-01",
+      "company": "Neiry",
+      "title": "Neiry представила обзор конференции о нейроимплантах и исследованиях на животных",
+      "status": "new",
+      "region": "RU",
+      "url": "https://neiry.ru/"
+    },
+    {
       "date": "2026-11-30",
       "company": "Neuralink",
       "title": "Neuralink объявила набор 20 участников для испытания нейроинтерфейса",
@@ -1657,7 +1681,7 @@
       "date": "2026-11-30",
       "company": "Нейроимпланты Элвис",
       "title": "Разработчик ELVIS рассказал об испытаниях зрительного импланта на приматах",
-      "status": "new",
+      "status": "blocked",
       "region": "RU",
       "url": "https://aura-tech.ru/information/news/nejrolektorium-raskryil-sekretyi-nejroimplantov-kotoryie-vozvrashhayut-zrenie-i-slux"
     },
@@ -1705,7 +1729,7 @@
       "date": "2026-11-27",
       "company": "ГК «Мадин»",
       "title": "«Мадин» анонсировала первый показ аппарата «Эллибри»",
-      "status": "new",
+      "status": "posted",
       "region": "RU",
       "url": "https://www.madin.ru/press/news/"
     },
@@ -5135,7 +5159,7 @@
         },
         {
           "text": "Деньги и инвесторы: Synchron привлекала капитал при участии фондов Джеффа Безоса и Билла Гейтса. В раунде Series C (объявлен в конце 2022 года) компания подняла 200 млн долларов на клиническую программу. Вывод для отрасли: приток венчурного капитала уровня Big Tech в инвазивный BCI показывает, что рынок нейроуправления протезами и ассистивной техникой инвесторы считают большим и долгосрочным.",
-          "status": "new"
+          "status": "posted"
         },
         {
           "text": "Продукт и применение: система адресована людям с тяжёлым параличом. Пациент силой мысли управляет цифровыми устройствами — курсором, набором текста, коммуникацией. Для реабилитации и протезирования это смежная технология: тот же декодированный моторный сигнал в перспективе управляет внешним манипулятором или протезом. Вывод для отрасли: BCI постепенно превращается из коммуникатора в универсальный интерфейс управления ассистивными устройствами.",
