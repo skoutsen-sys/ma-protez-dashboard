@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T03:29:38+00:00",
+  "generated_at": "2026-12-07T15:18:31+00:00",
   "totals": {
-    "total": 332,
-    "new": 16,
-    "posted": 280,
+    "total": 337,
+    "new": 19,
+    "posted": 282,
     "blocked": 36,
     "companies": 83
   },
@@ -12,8 +12,8 @@
     "mode": "auto",
     "max": 7
   },
-  "added_30d": 107,
-  "published_30d": 95,
+  "added_30d": 112,
+  "published_30d": 97,
   "series": [
     {
       "date": "2026-11-08",
@@ -191,9 +191,9 @@
     },
     {
       "date": "2026-12-07",
-      "added": 0,
-      "published": 0,
-      "width": null
+      "added": 5,
+      "published": 2,
+      "width": 1
     }
   ],
   "companies": [
@@ -547,7 +547,7 @@
       "size": "M",
       "owner": "Публичная (Nasdaq First North)",
       "site": "integrum.se",
-      "news_count": 1,
+      "news_count": 2,
       "story_count": 6
     },
     {
@@ -995,7 +995,7 @@
       "size": "M",
       "owner": "Частная",
       "site": "whill.inc",
-      "news_count": 3,
+      "news_count": 4,
       "story_count": 5
     },
     {
@@ -1109,7 +1109,7 @@
       "size": "L",
       "owner": "Частная (VC/РФПИ)",
       "site": "motorica.org",
-      "news_count": 14,
+      "news_count": 15,
       "story_count": 5
     },
     {
@@ -1193,7 +1193,7 @@
       "size": "M",
       "owner": "Дистрибуция (партнёр Ottobock)",
       "site": "ortokosmos.ru",
-      "news_count": 0,
+      "news_count": 1,
       "story_count": 2
     },
     {
@@ -1301,7 +1301,7 @@
       "size": "M",
       "owner": "Частная (АО)",
       "site": "cito-pro.ru",
-      "news_count": 4,
+      "news_count": 5,
       "story_count": 3
     },
     {
@@ -1638,12 +1638,44 @@
       "url": "https://www.youtube.com/watch?v=ugflD5MQjZQ"
     },
     {
+      "date": "2026-12-04",
+      "company": "Моторика",
+      "title": "«Моторика» представит протезы на Российской неделе здравоохранения",
+      "status": "posted",
+      "region": "RU",
+      "url": "https://telemoon.app/channel/motoricans/posts"
+    },
+    {
+      "date": "2026-12-04",
+      "company": "ОРТОКОСМОС",
+      "title": "«ОРТОКОСМОС» представил протезы на форуме «Преодоление»",
+      "status": "new",
+      "region": "RU",
+      "url": "https://tgview.site/en/channel/ortokosmosnews"
+    },
+    {
       "date": "2026-12-03",
       "company": "Integrum AB",
       "title": "Integrum увеличила квартальную выручку на 46,7% и вышла на положительную EBITDA",
       "status": "posted",
       "region": "world",
       "url": "https://www.inderes.fi/en/releases/integrum-publishes-interim-report-for-the-second-quarter-of-202627"
+    },
+    {
+      "date": "2026-12-03",
+      "company": "WHILL",
+      "title": "Электроколяска WHILL Model C Lite получила две награды за дизайн",
+      "status": "new",
+      "region": "world",
+      "url": "https://whill.inc/us/news/"
+    },
+    {
+      "date": "2026-12-03",
+      "company": "ЦИТО",
+      "title": "Пациент ЦИТО разработал устройство для сушки протезов",
+      "status": "new",
+      "region": "RU",
+      "url": "https://telemoon.app/ru/channel/cito_official"
     },
     {
       "date": "2026-12-02",
@@ -1660,6 +1692,14 @@
       "status": "posted",
       "region": "world",
       "url": "https://humanoidhomenews.com/psyonic-bionic-hand-teach-home-robots/"
+    },
+    {
+      "date": "2026-12-02",
+      "company": "Integrum",
+      "title": "Систему Integrum выбрали для операций в украинской программе протезирования",
+      "status": "new",
+      "region": "world",
+      "url": "https://www.mfn.se/a/integrum/integrums-opra-implant-system-valt-for-mer-an-halften-av-ingreppen-i-ukrainskt-pilotprogram-forsta-operationen-genomford.iframe"
     },
     {
       "date": "2026-12-01",
@@ -3265,7 +3305,7 @@
       "date": "2026-09-30",
       "company": "Rehabilitation fair",
       "title": "Rehabilitation fair 2026 в Варшаве — международная выставка реабилитации и физиотерапии",
-      "status": "new",
+      "status": "posted",
       "region": "world",
       "url": "https://worldexpo.pro/sector/medicina/exhibitions"
     },
@@ -5181,11 +5221,11 @@
         },
         {
           "text": "Технология: Utah Array — имплантируемый микроэлектродный массив, применяемый в мозге человека с 2004 года. На нём построено большинство протестированных на людях нейроинтерфейсов в мире. Вывод для отрасли: у Blackrock самый длинный клинический трек-рекорд среди инвазивных BCI, и именно накопленные годы данных о безопасности отличают её от новых игроков, которые только выходят на первых пациентов.",
-          "status": "new"
+          "status": "posted"
         },
         {
           "text": "Продукты: флагман — MoveAgain, имплантируемая BCI-система для парализованных пациентов, получившая статус FDA Breakthrough Device в 2021 году. В разработке Neuralace — интерфейс следующего поколения на 10 000+ каналов. Вывод для отрасли: рост числа каналов на порядок открывает более точное декодирование движений, а значит — более естественное управление протезами конечностей и экзоскелетами.",
-          "status": "new"
+          "status": "posted"
         },
         {
           "text": "Крупная сделка: в апреле 2024 года криптокомпания Tether вложила 200 млн долларов через своё подразделение Tether Evo и стала мажоритарным акционером Blackrock Neurotech; сделка оценила компанию примерно в 350 млн. До этого Blackrock подняла лишь около 10 млн венчурных денег. Вывод для отрасли: разовая инъекция капитала такого размера резко ускоряет путь от клиники к коммерческому продукту.",
