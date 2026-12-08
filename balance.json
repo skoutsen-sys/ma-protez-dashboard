@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T15:18:31+00:00",
+  "generated_at": "2026-12-08T05:00:15+00:00",
   "totals": {
     "total": 337,
-    "new": 19,
-    "posted": 282,
+    "new": 18,
+    "posted": 283,
     "blocked": 36,
     "companies": 83
   },
@@ -12,15 +12,9 @@
     "mode": "auto",
     "max": 7
   },
-  "added_30d": 112,
-  "published_30d": 97,
+  "added_30d": 97,
+  "published_30d": 94,
   "series": [
-    {
-      "date": "2026-11-08",
-      "added": 15,
-      "published": 4,
-      "width": 3
-    },
     {
       "date": "2026-11-09",
       "added": 14,
@@ -192,8 +186,14 @@
     {
       "date": "2026-12-07",
       "added": 5,
-      "published": 2,
+      "published": 3,
       "width": 1
+    },
+    {
+      "date": "2026-12-08",
+      "added": 0,
+      "published": 0,
+      "width": null
     }
   ],
   "companies": [
@@ -1649,7 +1649,7 @@
       "date": "2026-12-04",
       "company": "ОРТОКОСМОС",
       "title": "«ОРТОКОСМОС» представил протезы на форуме «Преодоление»",
-      "status": "new",
+      "status": "posted",
       "region": "RU",
       "url": "https://tgview.site/en/channel/ortokosmosnews"
     },
