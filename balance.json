@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-09T04:46:23+00:00",
+  "generated_at": "2026-12-09T20:55:27+00:00",
   "totals": {
-    "total": 337,
-    "new": 16,
-    "posted": 285,
+    "total": 344,
+    "new": 20,
+    "posted": 288,
     "blocked": 36,
     "companies": 83
   },
@@ -12,8 +12,8 @@
     "mode": "auto",
     "max": 7
   },
-  "added_30d": 83,
-  "published_30d": 91,
+  "added_30d": 90,
+  "published_30d": 94,
   "series": [
     {
       "date": "2026-11-10",
@@ -191,9 +191,9 @@
     },
     {
       "date": "2026-12-09",
-      "added": 0,
-      "published": 0,
-      "width": null
+      "added": 7,
+      "published": 3,
+      "width": 1
     }
   ],
   "companies": [
@@ -963,7 +963,7 @@
       "size": "XL",
       "owner": "Частная (Platinum Equity, с 2024)",
       "site": "sunrisemedical.com",
-      "news_count": 4,
+      "news_count": 5,
       "story_count": 5
     },
     {
@@ -995,7 +995,7 @@
       "size": "M",
       "owner": "Частная",
       "site": "whill.inc",
-      "news_count": 4,
+      "news_count": 5,
       "story_count": 5
     },
     {
@@ -1109,7 +1109,7 @@
       "size": "L",
       "owner": "Частная (VC/РФПИ)",
       "site": "motorica.org",
-      "news_count": 15,
+      "news_count": 16,
       "story_count": 5
     },
     {
@@ -1301,7 +1301,7 @@
       "size": "M",
       "owner": "Частная (АО)",
       "site": "cito-pro.ru",
-      "news_count": 5,
+      "news_count": 6,
       "story_count": 3
     },
     {
@@ -1630,6 +1630,38 @@
       "url": "https://sciforum.net/event/IOCPr2026"
     },
     {
+      "date": "2026-12-09",
+      "company": "Lifeward",
+      "title": "Страховщик за пять рабочих дней согласовал оплату экзоскелета ReWalk 7",
+      "status": "posted",
+      "region": "world",
+      "url": "https://www.globenewswire.com/de/news-release/2026/12/09/3418269/32993/en/lifeward-secures-expedited-unitedhealthcare-medicare-advantage-approval-for-rewalk-7-robotic-exoskeleton-advancing-reimbursement-momentum.html"
+    },
+    {
+      "date": "2026-12-09",
+      "company": "Моторика",
+      "title": "«Моторика» приобрела разработчика системы остеоинтеграции протезов",
+      "status": "posted",
+      "region": "RU",
+      "url": "https://www.kommersant.ru/doc/9166485"
+    },
+    {
+      "date": "2026-12-08",
+      "company": "BrainCo",
+      "title": "BrainCo сообщила об установке бионических протезов 10 тысячам человек за год",
+      "status": "new",
+      "region": "world",
+      "url": "https://fortune.com/2026/12/08/brainco-no-brain-surgery-required/"
+    },
+    {
+      "date": "2026-12-07",
+      "company": "Sunrise Medical",
+      "title": "Sunrise Medical представила коляску Quickie QS7 R с возможностью выбора карбоновой рамы",
+      "status": "new",
+      "region": "world",
+      "url": "https://dailymobilitydigest.com/news/quickie-qs7-r-carbon-fiber-rigid-wheelchair-launch/"
+    },
+    {
       "date": "2026-12-04",
       "company": "Neuralink",
       "title": "Участник испытания Neuralink рассказал о своём опыте",
@@ -1697,9 +1729,33 @@
       "date": "2026-12-02",
       "company": "Integrum",
       "title": "Систему Integrum выбрали для операций в украинской программе протезирования",
-      "status": "new",
+      "status": "posted",
       "region": "world",
       "url": "https://www.mfn.se/a/integrum/integrums-opra-implant-system-valt-for-mer-an-halften-av-ingreppen-i-ukrainskt-pilotprogram-forsta-operationen-genomford.iframe"
+    },
+    {
+      "date": "2026-12-02",
+      "company": "WHILL",
+      "title": "Сервис автономных колясок WHILL получил две награды аэропорта Хитроу",
+      "status": "new",
+      "region": "world",
+      "url": "https://whill.inc/us/"
+    },
+    {
+      "date": "2026-12-02",
+      "company": "НПЦ МТ «АРМЕД»",
+      "title": "«АРМЕД» анонсировал показ кресел-колясок на выставке во Владимире",
+      "status": "new",
+      "region": "RU",
+      "url": "https://www.armed.ru/news/npts-mt-armed-predstavit-svoyu-produktsiyu-na-vik-2026"
+    },
+    {
+      "date": "2026-12-02",
+      "company": "АО «ЦИТО»",
+      "title": "Генеральный директор ЦИТО получил благодарность за развитие реабилитационных технологий",
+      "status": "new",
+      "region": "RU",
+      "url": "https://e-cis.info/news/564/140248/"
     },
     {
       "date": "2026-12-01",
@@ -5243,11 +5299,11 @@
       "posts": [
         {
           "text": "Разбираем Neuralink — американскую нейротех-компанию Илона Маска, основанную в 2016 году. Цель — вживляемый чип, который позволит мозгу управлять электроникой и вернёт двигательные функции людям с параличом. Для нашей отрасли Neuralink — самый громкий (и самый амбициозный) игрок инвазивных BCI. Вывод: массовое внимание к теме нейроуправления во многом создано именно этим брендом, что подтягивает интерес инвесторов ко всему сегменту.",
-          "status": "new"
+          "status": "posted"
         },
         {
           "text": "Технология: имплант N1 (маркетинговое имя Telepathy) с тысячами электродов вживляется хирургическим роботом R1, который вводит тончайшие нити в кору мозга. Ставка — на высокую плотность каналов и автоматизацию имплантации. Вывод для отрасли: чем больше каналов и точнее установка, тем богаче декодируемый двигательный сигнал — фундамент для естественного управления протезом или роботизированной рукой.",
-          "status": "new"
+          "status": "posted"
         },
         {
           "text": "Клиника: первый человек получил имплант в январе 2024 года в рамках исследования PRIME; пациент управлял курсором и играл в шахматы силой мысли. В ноябре 2024-го запущено исследование CONVOY — управление роботизированной рукой; пациент с БАС Ник Рэй брал имплантом чашку и пил из неё. Вывод для отрасли: связка BCI и манипулятора — прямой мост к нейроуправляемому протезированию.",
