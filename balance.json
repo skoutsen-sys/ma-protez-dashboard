@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-09T20:55:27+00:00",
+  "generated_at": "2026-12-10T07:42:38+00:00",
   "totals": {
     "total": 344,
-    "new": 20,
-    "posted": 288,
+    "new": 19,
+    "posted": 289,
     "blocked": 36,
     "companies": 83
   },
@@ -13,14 +13,8 @@
     "max": 7
   },
   "added_30d": 90,
-  "published_30d": 94,
+  "published_30d": 91,
   "series": [
-    {
-      "date": "2026-11-10",
-      "added": 0,
-      "published": 4,
-      "width": null
-    },
     {
       "date": "2026-11-11",
       "added": 10,
@@ -194,6 +188,12 @@
       "added": 7,
       "published": 3,
       "width": 1
+    },
+    {
+      "date": "2026-12-10",
+      "added": 0,
+      "published": 1,
+      "width": null
     }
   ],
   "companies": [
@@ -1649,7 +1649,7 @@
       "date": "2026-12-08",
       "company": "BrainCo",
       "title": "BrainCo сообщила об установке бионических протезов 10 тысячам человек за год",
-      "status": "new",
+      "status": "posted",
       "region": "world",
       "url": "https://fortune.com/2026/12/08/brainco-no-brain-surgery-required/"
     },
