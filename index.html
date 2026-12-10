@@ -51,6 +51,14 @@
   ul.newslist li{padding:6px 2px;border-bottom:1px solid var(--line);display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
   .newslist .d{font-family:var(--mono);color:var(--muted);font-size:12px}
   .newslist .c{color:var(--teal);font-weight:600}
+  ul.newslist li.nrow{cursor:pointer}
+  ul.newslist li.nrow:hover .nt{text-decoration:underline}
+  ul.newslist li.nrow.open{background:var(--panel-2,rgba(127,127,127,.06))}
+  .nmore{flex-basis:100%;margin:6px 0 4px 24px;display:grid;gap:6px;cursor:default}
+  .nmore p{margin:0;font-size:14px;line-height:1.55}
+  .nmeta{font-size:12.5px;color:var(--muted);display:flex;gap:6px 14px;flex-wrap:wrap;align-items:center}
+  .nmeta a{color:var(--teal);font-weight:600}
+  .nmeta code{font-family:var(--mono);font-size:12px;background:var(--line);padding:1px 6px;border-radius:4px;cursor:copy}
   .bd{display:inline-block;width:16px;text-align:center;flex:none}
   .bd.good{color:var(--good)}.bd.block{color:var(--block)}.bd.amber{color:var(--amber)}
   .rf{font-size:11px}
@@ -144,7 +152,7 @@ const NS = "http://www.w3.org/2000/svg";
 const el = (n,at,txt) => { const e=document.createElementNS(NS,n); for(const k in at) e.setAttribute(k,at[k]); if(txt!=null) e.textContent=txt; return e; };
 
 let D=null, openKind=null;
-function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
 
 function tile(val, label, color, drill){
   const d=document.createElement("div"); d.className="stat"+(drill?" clickable":"");
@@ -169,10 +177,32 @@ function renderCompanies(){
 function renderNews(filter){
   let list=(D.news||[]);
   if(filter && filter!=="all") list=list.filter(n=>n.status===filter);
-  const label={all:"все",new:"готовы к публикации",posted:"опубликованы",blocked:"заблокированы"}[filter]||filter;
-  const badge=s=> s==="posted"?'<span class="bd good">✓</span>':(s==="blocked"?'<span class="bd block">🚫</span>':'<span class="bd amber">•</span>');
-  const rows=list.map(n=>`<li>${badge(n.status)}<span class="d">${esc(n.date||"—")}</span> <span class="c">${esc(n.company||"")}</span> — ${esc(n.title||"")}</li>`).join("");
-  return `<div class="card drillcard"><div class="drillhead"><b>Новости · ${label} · ${list.length}</b><button class="x" onclick="showDrill('news:${filter}')" aria-label="закрыть">✕</button></div><ul class="newslist">${rows||'<li>пусто</li>'}</ul></div>`;
+  const label={all:"все",new:"готовы к публикации",posted:"опубликованы",blocked:"заблокированы",low:"второстепенные"}[filter]||filter;
+  const badge=s=> s==="posted"?'<span class="bd good">✓</span>':(s==="blocked"?'<span class="bd block">🚫</span>':(s==="low"?'<span class="bd" title="второстепенная, в канал не идёт">◦</span>':'<span class="bd amber">•</span>'));
+  NEWS_SHOWN=list;
+  const rows=list.map((n,i)=>`<li class="nrow" data-i="${i}" tabindex="0" role="button" aria-expanded="false">${badge(n.status)}<span class="d">${esc(n.date||"—")}</span> <span class="c">${esc(n.company||"")}</span> — <span class="nt">${esc(n.title||"")}</span></li>`).join("");
+  return `<div class="card drillcard"><div class="drillhead"><b>Новости · ${label} · ${list.length}</b><button class="x" onclick="showDrill('news:${filter}')" aria-label="закрыть">✕</button></div><p style="font-size:12.5px;color:var(--muted);margin:-4px 0 8px">Нажми на новость — покажу текст, источник и id для ручной публикации.</p><ul class="newslist" onclick="newsClick(event)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();newsClick(event)}">${rows||'<li>пусто</li>'}</ul></div>`;
+}
+// Раскрытие новости по клику: текст, важность, тип, источник, id (для публикации через бота или publish.yml)
+let NEWS_SHOWN=[];
+const ST_LABEL={new:"готова к публикации",posted:"опубликована",blocked:"заблокирована",low:"второстепенная — в канал не идёт"};
+const EV_LABEL={deal:"сделка",product:"новинка",rnd:"разработки",exhibition:"выставка",partnership:"партнёрство",regulatory:"регистрация",clinical:"клиника",financial:"финансы",other:"прочее"};
+function newsClick(ev){
+  if(ev.target.closest("a, .nmore")) { const c=ev.target.closest("code[data-copy]"); if(c){ navigator.clipboard&&navigator.clipboard.writeText(c.dataset.copy); c.textContent="скопировано"; setTimeout(()=>c.textContent=c.dataset.copy,1200);} return; }
+  const li=ev.target.closest("li.nrow"); if(!li) return;
+  const open=li.querySelector(".nmore");
+  if(open){ open.remove(); li.classList.remove("open"); li.setAttribute("aria-expanded","false"); return; }
+  const n=NEWS_SHOWN[+li.dataset.i]; if(!n) return;
+  const meta=[];
+  meta.push(esc(ST_LABEL[n.status]||n.status)+(n.status==="posted"&&n.posted_at?" "+esc(n.posted_at.slice(0,10).split("-").reverse().join(".")):""));
+  if(n.importance!=null) meta.push("важность "+esc(n.importance)+" из 5");
+  if(n.event_type) meta.push(esc(EV_LABEL[n.event_type]||n.event_type));
+  if(n.dup_of) meta.push("повтор записи "+esc(n.dup_of));
+  if(n.url) meta.push(`<a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.source||"источник")} ↗</a>`);
+  if(n.id) meta.push(`id <code data-copy="${esc(n.id)}" title="нажми, чтобы скопировать">${esc(n.id)}</code>`);
+  const box=document.createElement("div"); box.className="nmore";
+  box.innerHTML=(n.summary?`<p>${esc(n.summary)}</p>`:"")+`<div class="nmeta">${meta.join("<span>·</span>")}</div>`;
+  li.append(box); li.classList.add("open"); li.setAttribute("aria-expanded","true");
 }
 
 let storyOpen=false;
