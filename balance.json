@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-11T05:51:21+00:00",
+  "generated_at": "2026-12-11T23:27:16+00:00",
   "totals": {
-    "total": 344,
-    "new": 16,
-    "posted": 290,
+    "total": 348,
+    "new": 18,
+    "posted": 292,
     "blocked": 36,
     "companies": 83
   },
@@ -12,15 +12,9 @@
     "mode": "auto",
     "max": 7
   },
-  "added_30d": 80,
-  "published_30d": 87,
+  "added_30d": 84,
+  "published_30d": 85,
   "series": [
-    {
-      "date": "2026-11-12",
-      "added": 0,
-      "published": 4,
-      "width": null
-    },
     {
       "date": "2026-11-13",
       "added": 12,
@@ -191,6 +185,12 @@
     },
     {
       "date": "2026-12-11",
+      "added": 4,
+      "published": 2,
+      "width": 1
+    },
+    {
+      "date": "2026-12-12",
       "added": 0,
       "published": 0,
       "width": null
@@ -212,7 +212,7 @@
       "size": "XL",
       "owner": "Публичная (Nasdaq Copenhagen: OSSR)",
       "site": "ossur.com",
-      "news_count": 9,
+      "news_count": 10,
       "story_count": 7
     },
     {
@@ -301,7 +301,7 @@
       "size": "L",
       "owner": "Частная",
       "site": "proteor.com",
-      "news_count": 4,
+      "news_count": 5,
       "story_count": 5
     },
     {
@@ -800,7 +800,7 @@
       "size": "M",
       "owner": "Частная (VC)",
       "site": "wandercraft.eu",
-      "news_count": 9,
+      "news_count": 10,
       "story_count": 6
     },
     {
@@ -915,7 +915,7 @@
       "size": "L",
       "owner": "Частная",
       "site": "neuralink.com",
-      "news_count": 10,
+      "news_count": 11,
       "story_count": 6
     },
     {
@@ -1702,6 +1702,38 @@
       "dup_of": ""
     },
     {
+      "date": "2026-12-09",
+      "company": "Össur",
+      "title": "Össur исследует оценку протезных стоп с помощью виртуальной реальности",
+      "status": "new",
+      "region": "world",
+      "url": "https://www.ru.is/en/news/can-neurotechnology-help-assess-and-improve-the-abilities-of-people-following-amputation",
+      "id": "e938e8a6ed8d",
+      "summary": "Össur и Рейкьявикский университет изучают, позволяют ли виртуальная реальность и измерения активности мозга и мышц выявить преимущества новых протезных стоп. В первоначальном исследовании сравниваются две модели и их влияние на равновесие пользователя.",
+      "source": "ru.is",
+      "importance": 3,
+      "event_type": "rnd",
+      "category": "prosthetics",
+      "posted_at": "",
+      "dup_of": ""
+    },
+    {
+      "date": "2026-12-09",
+      "company": "PROTEOR",
+      "title": "Во Франции коленный модуль PROTEOR QUATTRO включён в перечень возмещаемых изделий",
+      "status": "new",
+      "region": "world",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055207850",
+      "id": "ce3767cf138f",
+      "summary": "Франция опубликовала решение о включении коленного модуля с микропроцессорным управлением в перечень возмещаемых изделий. Возмещение предусмотрено для активных пользователей при соблюдении установленных критериев и после пробного периода не менее 15 дней.",
+      "source": "legifrance.gouv.fr",
+      "importance": 4,
+      "event_type": "regulatory",
+      "category": "prosthetics",
+      "posted_at": "",
+      "dup_of": ""
+    },
+    {
       "date": "2026-12-08",
       "company": "BrainCo",
       "title": "BrainCo сообщила об установке бионических протезов 10 тысячам человек за год",
@@ -1715,6 +1747,22 @@
       "event_type": "other",
       "category": "prosthetics",
       "posted_at": "2026-12-10T06:23:13.356362+00:00",
+      "dup_of": ""
+    },
+    {
+      "date": "2026-12-08",
+      "company": "Neuralink",
+      "title": "Neuralink показала управление роботизированной рукой с помощью нейроинтерфейса",
+      "status": "new",
+      "region": "world",
+      "url": "https://www.youtube.com/watch?v=8cfnbMmMzY4",
+      "id": "f7ac4ee511e9",
+      "summary": "Участник клинических испытаний Билли, парализованный ниже шеи, продемонстрировал управление роботизированной рукой с помощью нейроинтерфейса. Устройство остаётся исследовательским, а опыт одного участника не обязательно отражает результаты других.",
+      "source": "youtube.com",
+      "importance": 3,
+      "event_type": "clinical",
+      "category": "neurotech",
+      "posted_at": "",
       "dup_of": ""
     },
     {
@@ -1779,6 +1827,22 @@
       "event_type": "exhibition",
       "category": "prosthetics",
       "posted_at": "2026-12-07T16:23:11.959137+00:00",
+      "dup_of": ""
+    },
+    {
+      "date": "2026-12-04",
+      "company": "Wandercraft",
+      "title": "Экзоскелеты Atalante X и Indego Therapy сравнили в исследовании ходьбы",
+      "status": "new",
+      "region": "world",
+      "url": "https://exoskeletonreport.com/2026/12/exoskeleton-report-weekly-newsletter-archive-2026-week-49/",
+      "id": "85f52c1c68ce",
+      "summary": "Исследователи опубликовали препринт сравнения двух экзоскелетов с участием пяти человек с полной двигательной потерей функций после травмы спинного мозга. Четверо участников, для которых были доступны парные результаты шестиминутного теста ходьбы, прошли в среднем 134 метра в Atalante X и 75 метров в Indego Therapy.",
+      "source": "exoskeletonreport.com",
+      "importance": 3,
+      "event_type": "clinical",
+      "category": "exoskeleton",
+      "posted_at": "",
       "dup_of": ""
     },
     {
@@ -1897,7 +1961,7 @@
       "date": "2026-12-02",
       "company": "НПЦ МТ «АРМЕД»",
       "title": "«АРМЕД» анонсировал показ кресел-колясок на выставке во Владимире",
-      "status": "new",
+      "status": "posted",
       "region": "RU",
       "url": "https://www.armed.ru/news/npts-mt-armed-predstavit-svoyu-produktsiyu-na-vik-2026",
       "id": "906942600876",
@@ -1906,14 +1970,14 @@
       "importance": 2,
       "event_type": "exhibition",
       "category": "wheelchair",
-      "posted_at": "",
+      "posted_at": "2026-12-11T06:23:13.855112+00:00",
       "dup_of": ""
     },
     {
       "date": "2026-12-02",
       "company": "АО «ЦИТО»",
       "title": "Генеральный директор ЦИТО получил благодарность за развитие реабилитационных технологий",
-      "status": "new",
+      "status": "posted",
       "region": "RU",
       "url": "https://e-cis.info/news/564/140248/",
       "id": "1a9553911bc6",
@@ -1922,7 +1986,7 @@
       "importance": 2,
       "event_type": "other",
       "category": "prosthetics",
-      "posted_at": "",
+      "posted_at": "2026-12-11T16:23:11.455900+00:00",
       "dup_of": ""
     },
     {
@@ -8067,11 +8131,11 @@
         },
         {
           "text": "Масштаб и деньги: к 2026 году Neuralink подняла около 1,85 млрд долларов суммарно; раунд 2025 года на 600 млн прошёл при оценке порядка 9 млрд. К концу 2025-го число имплантированных пациентов исчислялось единицами и продолжало расти. Вывод для отрасли: капитализация и темп набора пациентов задают в сегменте BCI планку, на которую ориентируются и конкуренты, и регуляторы.",
-          "status": "new"
+          "status": "posted"
         },
         {
           "text": "Итог по Neuralink: для протезирования и реабилитации это смежная, но стратегически важная технология — интерфейс, который снимает намерение движения прямо с коры мозга. Если решения дозреют до клинической рутины, управление протезом конечности перестанет зависеть от остаточных мышц и будет идти напрямую от мысли. Пока это исследовательская стадия, но вектор для отрасли задан однозначно.",
-          "status": "new"
+          "status": "posted"
         }
       ]
     },
