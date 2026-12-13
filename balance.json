@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-13T06:24:39+00:00",
+  "generated_at": "2026-12-13T23:46:26+00:00",
   "totals": {
-    "total": 348,
-    "new": 15,
-    "posted": 295,
+    "total": 354,
+    "new": 19,
+    "posted": 297,
     "blocked": 36,
     "companies": 83
   },
@@ -12,15 +12,9 @@
     "mode": "auto",
     "max": 7
   },
-  "added_30d": 72,
-  "published_30d": 83,
+  "added_30d": 78,
+  "published_30d": 81,
   "series": [
-    {
-      "date": "2026-11-14",
-      "added": 0,
-      "published": 4,
-      "width": null
-    },
     {
       "date": "2026-11-15",
       "added": 4,
@@ -191,8 +185,14 @@
     },
     {
       "date": "2026-12-13",
+      "added": 6,
+      "published": 3,
+      "width": 1
+    },
+    {
+      "date": "2026-12-14",
       "added": 0,
-      "published": 1,
+      "published": 0,
       "width": null
     }
   ],
@@ -231,7 +231,7 @@
       "size": "XL",
       "owner": "Частная, миноритарий EQT",
       "site": "ottobock.com",
-      "news_count": 29,
+      "news_count": 30,
       "story_count": 7
     },
     {
@@ -283,7 +283,7 @@
       "size": "L",
       "owner": "Частная",
       "site": "fillauer.com",
-      "news_count": 1,
+      "news_count": 2,
       "story_count": 5
     },
     {
@@ -1385,7 +1385,7 @@
       "size": "M",
       "owner": "Частная",
       "site": "armed.ru",
-      "news_count": 2,
+      "news_count": 3,
       "story_count": 3
     },
     {
@@ -1436,7 +1436,7 @@
       "size": "S",
       "owner": "Частная",
       "site": "steplife.ru",
-      "news_count": 6,
+      "news_count": 7,
       "story_count": 3
     },
     {
@@ -1654,6 +1654,38 @@
       "dup_of": ""
     },
     {
+      "date": "2026-12-11",
+      "company": "АРМЕД",
+      "title": "АРМЕД представил кресла-коляски на выставке «Здравоохранение 2026»",
+      "status": "posted",
+      "region": "RU",
+      "url": "https://www.armed.ru/news/shirokaya-ekspozitsiya-i-vysokiy-interes-posetiteley-itogi-uchastiya-armed-na-vystavke-zdravookhrane",
+      "id": "21833a7d29f3",
+      "summary": "На выставке в Москве компания показала механические и электрические кресла-коляски, в том числе специализированную модель «Эвита Нео» для детей. Специалисты консультировали посетителей по характеристикам и применению оборудования.",
+      "source": "armed.ru",
+      "importance": 3,
+      "event_type": "exhibition",
+      "category": "wheelchair",
+      "posted_at": "2026-12-13T16:23:13.776213+00:00",
+      "dup_of": ""
+    },
+    {
+      "date": "2026-12-10",
+      "company": "Hanger Clinic",
+      "title": "Специалист Hanger Clinic рассказал о выборе протеза с учётом потребностей пациента",
+      "status": "posted",
+      "region": "world",
+      "url": "https://www.workcompwire.com/2026/12/guest-post-the-right-prosthetic-technology-starts-with-the-right-question/",
+      "id": "2741892228ec",
+      "summary": "Руководитель направления протезирования верхних конечностей Стив Мандачина призвал выбирать устройство исходя из целей пациента и условий его работы и жизни, а не только технической сложности. По его словам, Hanger Clinic оценивает функцию, удовлетворённость и использование протеза на разных этапах помощи.",
+      "source": "workcompwire.com",
+      "importance": 3,
+      "event_type": "other",
+      "category": "prosthetics",
+      "posted_at": "2026-12-13T16:23:14.249734+00:00",
+      "dup_of": ""
+    },
+    {
       "date": "2026-12-09",
       "company": "MDPI / Prosthesis (организатор)",
       "title": "2-я Международная онлайн-конференция по протезированию (9–11 декабря 2026)",
@@ -1734,6 +1766,38 @@
       "dup_of": ""
     },
     {
+      "date": "2026-12-09",
+      "company": "Ottobock",
+      "title": "Ottobock участвует в испытании управления протезом с помощью имплантированных электродов",
+      "status": "new",
+      "region": "world",
+      "url": "https://opedge.com/blue-arbor-ottobock-participate-in-prosthetic-control-research/",
+      "id": "8a14480fea48",
+      "summary": "Венский медицинский университет, Blue Arbor Technologies и Ottobock исследуют систему управления протезом руки с имплантированными электродами. В исследовании осуществимости участвуют два человека; технология пока не доказала клиническую эффективность.",
+      "source": "opedge.com",
+      "importance": 4,
+      "event_type": "clinical",
+      "category": "neurotech",
+      "posted_at": "",
+      "dup_of": ""
+    },
+    {
+      "date": "2026-12-09",
+      "company": "BrainCo",
+      "title": "BrainCo сообщила о протезировании около 10 тысяч человек за год",
+      "status": "new",
+      "region": "world",
+      "url": "https://insidebci.com/market/2026-12-09-brainco-10000-amputees-prosthetics-china-nyx-he-fortune-macau/",
+      "id": "666f8f1b3544",
+      "summary": "По заявлению BrainCo, её протезы помогли около 10 тысячам человек в Китае восстановить подвижность в 2025 году. Издание отмечает, что цифра не подтверждена независимо, а разбивка между протезами рук и ног не раскрыта.",
+      "source": "insidebci.com",
+      "importance": 3,
+      "event_type": "other",
+      "category": "prosthetics",
+      "posted_at": "",
+      "dup_of": ""
+    },
+    {
       "date": "2026-12-08",
       "company": "BrainCo",
       "title": "BrainCo сообщила об установке бионических протезов 10 тысячам человек за год",
@@ -1766,6 +1830,22 @@
       "dup_of": ""
     },
     {
+      "date": "2026-12-08",
+      "company": "Steplife",
+      "title": "Steplife создала цифрового помощника для настройки протезов ног",
+      "status": "new",
+      "region": "RU",
+      "url": "https://max.ru/vedomosti/AaJWvPUbWnw",
+      "id": "c6997adfb17d",
+      "summary": "Компания разработала помощника на основе искусственного интеллекта, который строит объёмную модель движения пациента по видеозаписи. Полученные данные помогают врачу индивидуально настроить бионический протез и скорректировать походку.",
+      "source": "max.ru",
+      "importance": 3,
+      "event_type": "product",
+      "category": "prosthetics",
+      "posted_at": "",
+      "dup_of": ""
+    },
+    {
       "date": "2026-12-07",
       "company": "Sunrise Medical",
       "title": "Sunrise Medical представила коляску Quickie QS7 R с возможностью выбора карбоновой рамы",
@@ -1779,6 +1859,22 @@
       "event_type": "product",
       "category": "wheelchair",
       "posted_at": "2026-12-10T16:23:10.172456+00:00",
+      "dup_of": ""
+    },
+    {
+      "date": "2026-12-07",
+      "company": "Fillauer",
+      "title": "Представлено описание гидравлической стопы Fillauer Traverse K2",
+      "status": "new",
+      "region": "world",
+      "url": "https://opedge.com/expanding-hydraulic-mobility-for-k2-users/",
+      "id": "64a557bdee7c",
+      "summary": "В отраслевом издании опубликовано описание стопы Traverse K2 для пользователей с уровнем активности K2. Гидравлический модуль работает без батареи и позволяет независимо настраивать сгибание в обоих направлениях; данные клинических сравнений в публикации не приведены.",
+      "source": "opedge.com",
+      "importance": 3,
+      "event_type": "product",
+      "category": "prosthetics",
+      "posted_at": "",
       "dup_of": ""
     },
     {
@@ -8153,11 +8249,11 @@
         },
         {
           "text": "Продукт: ARC-EX стала первой коммерчески одобренной технологией для восстановления функции кисти у людей с травмой спинного мозга. Для реабилитации это принципиально: возврат работы рук напрямую повышает бытовую самостоятельность пациента. Вывод для отрасли: ONWARD переводит нейростимуляцию из разряда экспериментов в разряд допущенного к рынку инструмента восстановления функций.",
-          "status": "new"
+          "status": "posted"
         },
         {
           "text": "Структура: ONWARD Medical — публичная компания, торгуется на Euronext под тикером ONWD; рыночная капитализация по последним данным около 234 млн долларов. Вывод для отрасли: выход на биржу означает публичную отчётность и доступ к рынку капитала — редкий для нейрореабилитации статус, повышающий прозрачность клинического и коммерческого прогресса для партнёров.",
-          "status": "new"
+          "status": "posted"
         },
         {
           "text": "Итог по ONWARD Medical: компания заняла нишу нейростимуляции при травме спинного мозга, где смыкаются реабилитация и восстановление движения. В отличие от протеза, который замещает утраченную конечность, ARC Therapy работает на восстановление собственной функции пациента. Вывод для отрасли: это дополняющий протезированию трек — вернуть движение там, где конечность цела, но нарушена связь с мозгом.",
