@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-15T11:25:51+00:00",
+  "generated_at": "2026-12-16T05:56:11+00:00",
   "totals": {
-    "total": 354,
+    "total": 355,
     "new": 15,
-    "posted": 300,
+    "posted": 301,
     "blocked": 37,
     "companies": 83
   },
@@ -12,15 +12,9 @@
     "mode": "auto",
     "max": 7
   },
-  "added_30d": 74,
-  "published_30d": 80,
+  "added_30d": 75,
+  "published_30d": 77,
   "series": [
-    {
-      "date": "2026-11-16",
-      "added": 0,
-      "published": 4,
-      "width": null
-    },
     {
       "date": "2026-11-17",
       "added": 4,
@@ -192,7 +186,13 @@
     {
       "date": "2026-12-15",
       "added": 0,
-      "published": 1,
+      "published": 2,
+      "width": 1
+    },
+    {
+      "date": "2026-12-16",
+      "added": 1,
+      "published": 0,
       "width": null
     }
   ],
@@ -1436,7 +1436,7 @@
       "size": "S",
       "owner": "Частная",
       "site": "steplife.ru",
-      "news_count": 7,
+      "news_count": 8,
       "story_count": 3
     },
     {
@@ -1635,6 +1635,22 @@
       "event_type": "other",
       "category": "prosthetics",
       "posted_at": "2026-11-09T11:23:11.709833+00:00",
+      "dup_of": ""
+    },
+    {
+      "date": "2026-12-13",
+      "company": "Steplife",
+      "title": "Steplife испытывает систему настройки протезов по видеозаписи походки",
+      "status": "new",
+      "region": "RU",
+      "url": "https://itrussia.media/ru/article/shag-za-shagom-v-rossii-sozdana-sistema-nastroyki-protezov-po-video-12-12-2026",
+      "id": "9629125c78ee",
+      "summary": "Steplife разработала систему, которая анализирует видео со смартфона и рассчитывает параметры походки для настройки протезов нижних конечностей. Разработку испытывают в медицинском учреждении Москвы; по данным производителя, она совместима с протезами разных компаний.",
+      "source": "itrussia.media",
+      "importance": 3,
+      "event_type": "rnd",
+      "category": "prosthetics",
+      "posted_at": "",
       "dup_of": ""
     },
     {
@@ -1929,7 +1945,7 @@
       "date": "2026-12-04",
       "company": "Wandercraft",
       "title": "Экзоскелеты Atalante X и Indego Therapy сравнили в исследовании ходьбы",
-      "status": "new",
+      "status": "posted",
       "region": "world",
       "url": "https://exoskeletonreport.com/2026/12/exoskeleton-report-weekly-newsletter-archive-2026-week-49/",
       "id": "85f52c1c68ce",
@@ -1938,7 +1954,7 @@
       "importance": 3,
       "event_type": "clinical",
       "category": "exoskeleton",
-      "posted_at": "",
+      "posted_at": "2026-12-15T16:23:17.753508+00:00",
       "dup_of": ""
     },
     {
@@ -8275,7 +8291,7 @@
         },
         {
           "text": "Владение: с 2013 года Permobil полностью принадлежит Patricia Industries — подразделению шведского холдинга Investor AB, за которым стоят фонды семьи Валленберг. Вывод для отрасли: за нишевым производителем реабилитационной техники стоит один из крупнейших и самых терпеливых промышленных капиталов Европы, что даёт долгий горизонт инвестиций в R&D, а не гонку за квартальным результатом.",
-          "status": "new"
+          "status": "posted"
         },
         {
           "text": "Масштаб: Permobil Group позиционируется как глобальный лидер в Complex Rehab Technology, присутствует более чем в 17 странах, штат около 1600 человек, годовой оборот превышает 4 млрд шведских крон. Вывод для отрасли: связка собственного производства колясок, посадки и противопролежневых систем даёт компании контроль над всей цепочкой сложной реабилитации пациента, а не только над шасси коляски.",
