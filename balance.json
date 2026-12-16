@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16T05:56:11+00:00",
+  "generated_at": "2026-12-16T17:13:09+00:00",
   "totals": {
     "total": 355,
-    "new": 15,
-    "posted": 301,
-    "blocked": 37,
+    "new": 12,
+    "posted": 303,
+    "blocked": 38,
     "companies": 83
   },
   "width": {
@@ -13,7 +13,7 @@
     "max": 7
   },
   "added_30d": 75,
-  "published_30d": 77,
+  "published_30d": 79,
   "series": [
     {
       "date": "2026-11-17",
@@ -192,7 +192,7 @@
     {
       "date": "2026-12-16",
       "added": 1,
-      "published": 0,
+      "published": 2,
       "width": null
     }
   ],
@@ -1641,7 +1641,7 @@
       "date": "2026-12-13",
       "company": "Steplife",
       "title": "Steplife испытывает систему настройки протезов по видеозаписи походки",
-      "status": "new",
+      "status": "blocked",
       "region": "RU",
       "url": "https://itrussia.media/ru/article/shag-za-shagom-v-rossii-sozdana-sistema-nastroyki-protezov-po-video-12-12-2026",
       "id": "9629125c78ee",
@@ -1651,7 +1651,7 @@
       "event_type": "rnd",
       "category": "prosthetics",
       "posted_at": "",
-      "dup_of": ""
+      "dup_of": "c6997adfb17d"
     },
     {
       "date": "2026-12-11",
@@ -5369,7 +5369,7 @@
       "date": "2026-09-29",
       "company": "Fillauer",
       "title": "Fillauer запускает новую линию гидравлических стоп Traverse™",
-      "status": "new",
+      "status": "posted",
       "region": "world",
       "url": "https://corporate.hanger.com/news/",
       "id": "c9a9e90b9934",
@@ -5378,7 +5378,7 @@
       "importance": 3,
       "event_type": "product",
       "category": "prosthetics",
-      "posted_at": "",
+      "posted_at": "2026-12-16T06:23:16.986796+00:00",
       "dup_of": ""
     },
     {
@@ -5417,7 +5417,7 @@
       "date": "2026-09-28",
       "company": "Hanger Inc",
       "title": "Hanger приобретает Numotion, формируя лидера в области мобильности и помощи пациентам",
-      "status": "new",
+      "status": "posted",
       "region": "world",
       "url": "https://www.homecaremag.com/numotion-acquired-by-op-specialist-hanger-inc/",
       "id": "d4635b9df7d1",
@@ -5426,7 +5426,7 @@
       "importance": 4,
       "event_type": "deal",
       "category": "other",
-      "posted_at": "",
+      "posted_at": "2026-12-16T16:23:14.046576+00:00",
       "dup_of": ""
     },
     {
@@ -8295,11 +8295,11 @@
         },
         {
           "text": "Масштаб: Permobil Group позиционируется как глобальный лидер в Complex Rehab Technology, присутствует более чем в 17 странах, штат около 1600 человек, годовой оборот превышает 4 млрд шведских крон. Вывод для отрасли: связка собственного производства колясок, посадки и противопролежневых систем даёт компании контроль над всей цепочкой сложной реабилитации пациента, а не только над шасси коляски.",
-          "status": "new"
+          "status": "posted"
         },
         {
           "text": "Итог по Permobil: компания выстроила модель, где сложная реабилитационная коляска — не транспорт, а медицинское изделие с индивидуальной посадкой, позиционированием и защитой кожи. Стратегия строится вокруг бренд-портфеля и стабильного долгосрочного собственника. Вывод для отрасли: Permobil задаёт эталон того, как нишевый CRT-производитель превращается в глобальную инженерную группу.",
-          "status": "new"
+          "status": "posted"
         }
       ]
     },
