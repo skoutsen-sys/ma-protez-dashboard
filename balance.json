@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-19T05:09:41+00:00",
+  "generated_at": "2026-12-19T12:02:58+00:00",
   "totals": {
-    "total": 357,
-    "new": 10,
-    "posted": 307,
+    "total": 365,
+    "new": 17,
+    "posted": 308,
     "blocked": 38,
     "companies": 83
   },
@@ -12,8 +12,8 @@
     "mode": "auto",
     "max": 7
   },
-  "added_30d": 69,
-  "published_30d": 74,
+  "added_30d": 77,
+  "published_30d": 75,
   "series": [
     {
       "date": "2026-11-20",
@@ -191,9 +191,9 @@
     },
     {
       "date": "2026-12-19",
-      "added": 0,
-      "published": 0,
-      "width": null
+      "added": 8,
+      "published": 1,
+      "width": 2
     }
   ],
   "companies": [
@@ -231,7 +231,7 @@
       "size": "XL",
       "owner": "Частная, миноритарий EQT",
       "site": "ottobock.com",
-      "news_count": 30,
+      "news_count": 31,
       "story_count": 7
     },
     {
@@ -1177,7 +1177,7 @@
       "size": "S",
       "owner": "Частная",
       "site": "salut-ortho.ru",
-      "news_count": 1,
+      "news_count": 2,
       "story_count": 2
     },
     {
@@ -1193,7 +1193,7 @@
       "size": "M",
       "owner": "Дистрибуция (партнёр Ottobock)",
       "site": "ortokosmos.ru",
-      "news_count": 1,
+      "news_count": 2,
       "story_count": 2
     },
     {
@@ -1638,6 +1638,54 @@
       "dup_of": ""
     },
     {
+      "date": "2026-12-17",
+      "company": "OYMotion Technology",
+      "title": "OYMotion привлекла несколько сотен миллионов юаней",
+      "status": "new",
+      "region": "world",
+      "url": "https://36kr.jp/505279/",
+      "id": "23a5e6070433",
+      "summary": "Разработчик нейроинтерфейсов и бионических кистей привлёк инвестиции в раунде серии D. По данным источника, средства главным образом направят на коммерциализацию продуктов для робототехники; компания также разрабатывает реабилитационный экзоскелет для пальцев.",
+      "source": "36kr.jp",
+      "importance": 4,
+      "event_type": "deal",
+      "category": "neurotech",
+      "posted_at": "",
+      "dup_of": ""
+    },
+    {
+      "date": "2026-12-17",
+      "company": "ОРТОКОСМОС",
+      "title": "Специалист ОРТОКОСМОС рассказал об индивидуальных силиконовых протезах",
+      "status": "new",
+      "region": "RU",
+      "url": "https://rutube.ru/video/8e4e341c93c227efb54991b74ed55220/",
+      "id": "ad38327cc5c1",
+      "summary": "Анапластолог Никита Лантух ответил на вопросы об изготовлении и использовании силиконовых протезов. В выпуске он рассказал о подборе оттенка кожи, воссоздании формы и фиксации протеза пальца.",
+      "source": "rutube.ru",
+      "importance": 3,
+      "event_type": "other",
+      "category": "prosthetics",
+      "posted_at": "",
+      "dup_of": ""
+    },
+    {
+      "date": "2026-12-17",
+      "company": "Marins Inc.",
+      "title": "Глава Marins призвала учитывать опыт пользователей при разработке протезов рук",
+      "status": "new",
+      "region": "world",
+      "url": "https://marinsmed.com/blogs/stories-and-insights/who-defines-progress-in-upper-limb-prosthetics",
+      "id": "b8bbd4efc635",
+      "summary": "Сооснователь и руководитель Marins Сьюзен Дюбре заявила, что техническая сложность протеза не всегда означает большую функциональность и самостоятельность пользователя. Она подчеркнула преимущества механического управления силой захвата и важность обратной связи при выборе направлений разработки.",
+      "source": "marinsmed.com",
+      "importance": 3,
+      "event_type": "other",
+      "category": "prosthetics",
+      "posted_at": "",
+      "dup_of": ""
+    },
+    {
       "date": "2026-12-16",
       "company": "Lifeward",
       "title": "Lifeward расширяет распространение экзоскелета ReWalk в США",
@@ -1651,6 +1699,70 @@
       "event_type": "partnership",
       "category": "exoskeleton",
       "posted_at": "2026-12-17T16:23:15.109461+00:00",
+      "dup_of": ""
+    },
+    {
+      "date": "2026-12-16",
+      "company": "Салют Орто",
+      "title": "Руководитель «Салют Орто» рассказал об испытании коленного модуля",
+      "status": "new",
+      "region": "RU",
+      "url": "https://telegraminformer.com/ru/channels/about_people_heroes",
+      "id": "89b04fec440b",
+      "summary": "Иван Худяков рассказал о тестировании протеза с коленным модулем «Актив-2». По его словам, после установки испытатель смог подниматься по лестнице переменным шагом; это отдельное наблюдение, а не результат сравнительного клинического исследования.",
+      "source": "telegraminformer.com",
+      "importance": 3,
+      "event_type": "other",
+      "category": "prosthetics",
+      "posted_at": "",
+      "dup_of": ""
+    },
+    {
+      "date": "2026-12-16",
+      "company": "Lifeward Ltd.",
+      "title": "Lifeward договорилась о расширении распространения экзоскелета ReWalk в США",
+      "status": "new",
+      "region": "world",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422683/0/en/lifeward-secures-rewalk-exoskeleton-distribution-with-nation-s-leading-mobility-network.html",
+      "id": "afd135efe9b9",
+      "summary": "Lifeward заключила соглашение с Numotion о распространении персонального экзоскелета ReWalk на национальном уровне. Поэтапный запуск намечен на январь 2027 года, а охват всей страны компании планируют обеспечить к концу 2027 года.",
+      "source": "globenewswire.com",
+      "importance": 4,
+      "event_type": "deal",
+      "category": "exoskeleton",
+      "posted_at": "",
+      "dup_of": ""
+    },
+    {
+      "date": "2026-12-16",
+      "company": "REVERSA",
+      "title": "Консорциум REVERSA получил грант на разработку компонентов для протезов ног",
+      "status": "new",
+      "region": "world",
+      "url": "https://justraised.io/rounds/5023",
+      "id": "a48c219f2110",
+      "summary": "Возглавляемый REVERSA консорциум получил грант в размере 3,94 млн злотых на разработку интеллектуальных модульных компонентов для диагностики, настройки и мониторинга протезов нижних конечностей. Исследовательским партнёром проекта выступает Вроцлавский политехнический университет.",
+      "source": "justraised.io",
+      "importance": 4,
+      "event_type": "rnd",
+      "category": "prosthetics",
+      "posted_at": "",
+      "dup_of": ""
+    },
+    {
+      "date": "2026-12-15",
+      "company": "Lifeward Ltd.",
+      "title": "Lifeward приостановила продвижение реабилитационных дорожек в Евросоюзе",
+      "status": "new",
+      "region": "world",
+      "url": "https://s6y.io/c/lfwd/0001178913-26-005727/zk2636641.htm",
+      "id": "f6de3f4c6a2a",
+      "summary": "Компания сообщила о временной приостановке продвижения дорожек Neo и Neo+ в ЕС и некоторых других юрисдикциях до завершения процедуры переклассификации. Lifeward рассчитывает получить необходимое разрешение к концу января 2027 года, но сроки зависят от регуляторной проверки.",
+      "source": "s6y.io",
+      "importance": 3,
+      "event_type": "regulatory",
+      "category": "other",
+      "posted_at": "",
       "dup_of": ""
     },
     {
@@ -1668,6 +1780,22 @@
       "category": "prosthetics",
       "posted_at": "",
       "dup_of": "c6997adfb17d"
+    },
+    {
+      "date": "2026-12-12",
+      "company": "Ottobock",
+      "title": "Имплантированные электроды испытывают для управления протезом руки",
+      "status": "new",
+      "region": "world",
+      "url": "https://imeacpo.com/2026/12/12/implanted-electrodes-prosthetic-control-vienna/",
+      "id": "66ab322c9dde",
+      "summary": "Ottobock, Венский медицинский университет и Blue Arbor Technologies исследуют управление протезом с помощью электродов, имплантированных в мышечную ткань. В исследовании участвуют два пациента; система пока не одобрена для коммерческого применения. Материал опубликован 12 декабря на основе сообщения Ottobock от 9 декабря.",
+      "source": "imeacpo.com",
+      "importance": 4,
+      "event_type": "clinical",
+      "category": "neurotech",
+      "posted_at": "",
+      "dup_of": ""
     },
     {
       "date": "2026-12-11",
@@ -5625,7 +5753,7 @@
       "date": "2026-09-11",
       "company": "Мадин",
       "title": "ГК «Мадин» принимает делегацию из Ирака, уже купившую локомоторный комплекс NeuroHelper",
-      "status": "new",
+      "status": "posted",
       "region": "RU",
       "url": "https://madin.ru/press/news/gk-madin-gotovitsya-prinyat-gostey-iz-iraka/",
       "id": "2d73451e5be7",
@@ -5634,7 +5762,7 @@
       "importance": 3,
       "event_type": "partnership",
       "category": "exoskeleton",
-      "posted_at": "",
+      "posted_at": "2026-12-19T06:23:20.058327+00:00",
       "dup_of": ""
     },
     {
@@ -8357,7 +8485,7 @@
         },
         {
           "text": "Итог по Sunrise Medical: это глобальная мультибрендовая платформа с полным охватом — от лёгких активных колясок Quickie и RGK до посадки JAY и детских решений Zippie. Модель роста строится на консолидации сильных брендов и смене финансовых собственников. Вывод для отрасли: Sunrise — эталон того, как рынок кресел-колясок укрупняется вокруг нескольких транснациональных групп.",
-          "status": "new"
+          "status": "posted"
         }
       ]
     },
