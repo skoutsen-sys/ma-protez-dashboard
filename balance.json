@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-20T14:31:49+00:00",
+  "generated_at": "2026-12-20T20:04:06+00:00",
   "totals": {
     "total": 365,
-    "new": 14,
-    "posted": 310,
-    "blocked": 39,
+    "new": 12,
+    "posted": 311,
+    "blocked": 40,
     "companies": 83
   },
   "width": {
@@ -13,7 +13,7 @@
     "max": 7
   },
   "added_30d": 77,
-  "published_30d": 74,
+  "published_30d": 75,
   "series": [
     {
       "date": "2026-11-21",
@@ -192,7 +192,7 @@
     {
       "date": "2026-12-20",
       "added": 0,
-      "published": 1,
+      "published": 2,
       "width": null
     }
   ],
@@ -1721,7 +1721,7 @@
       "date": "2026-12-16",
       "company": "Lifeward Ltd.",
       "title": "Lifeward договорилась о расширении распространения экзоскелета ReWalk в США",
-      "status": "new",
+      "status": "blocked",
       "region": "world",
       "url": "https://www.globenewswire.com/news-release/2026/12/16/3422683/0/en/lifeward-secures-rewalk-exoskeleton-distribution-with-nation-s-leading-mobility-network.html",
       "id": "afd135efe9b9",
@@ -1731,13 +1731,13 @@
       "event_type": "deal",
       "category": "exoskeleton",
       "posted_at": "",
-      "dup_of": ""
+      "dup_of": "ba4d4c08381c"
     },
     {
       "date": "2026-12-16",
       "company": "REVERSA",
       "title": "Консорциум REVERSA получил грант на разработку компонентов для протезов ног",
-      "status": "new",
+      "status": "posted",
       "region": "world",
       "url": "https://justraised.io/rounds/5023",
       "id": "a48c219f2110",
@@ -1746,7 +1746,7 @@
       "importance": 4,
       "event_type": "rnd",
       "category": "prosthetics",
-      "posted_at": "",
+      "posted_at": "2026-12-20T16:23:19.107670+00:00",
       "dup_of": ""
     },
     {
