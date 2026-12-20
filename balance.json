@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T00:56:03+00:00",
+  "generated_at": "2026-12-20T08:08:33+00:00",
   "totals": {
     "total": 365,
-    "new": 15,
-    "posted": 309,
+    "new": 14,
+    "posted": 310,
     "blocked": 39,
     "companies": 83
   },
@@ -13,7 +13,7 @@
     "max": 7
   },
   "added_30d": 77,
-  "published_30d": 73,
+  "published_30d": 74,
   "series": [
     {
       "date": "2026-11-21",
@@ -192,7 +192,7 @@
     {
       "date": "2026-12-20",
       "added": 0,
-      "published": 0,
+      "published": 1,
       "width": null
     }
   ],
@@ -1673,7 +1673,7 @@
       "date": "2026-12-17",
       "company": "Marins Inc.",
       "title": "Глава Marins призвала учитывать опыт пользователей при разработке протезов рук",
-      "status": "new",
+      "status": "posted",
       "region": "world",
       "url": "https://marinsmed.com/blogs/stories-and-insights/who-defines-progress-in-upper-limb-prosthetics",
       "id": "b8bbd4efc635",
@@ -1682,7 +1682,7 @@
       "importance": 3,
       "event_type": "other",
       "category": "prosthetics",
-      "posted_at": "",
+      "posted_at": "2026-12-20T06:23:14.792992+00:00",
       "dup_of": ""
     },
     {
