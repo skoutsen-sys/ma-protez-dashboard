@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-21T15:16:35+00:00",
+  "generated_at": "2026-12-21T23:00:06+00:00",
   "totals": {
     "total": 369,
-    "new": 15,
-    "posted": 312,
+    "new": 14,
+    "posted": 313,
     "blocked": 40,
     "companies": 83
   },
@@ -13,14 +13,8 @@
     "max": 7
   },
   "added_30d": 76,
-  "published_30d": 73,
+  "published_30d": 71,
   "series": [
-    {
-      "date": "2026-11-22",
-      "added": 0,
-      "published": 3,
-      "width": null
-    },
     {
       "date": "2026-11-23",
       "added": 7,
@@ -192,8 +186,14 @@
     {
       "date": "2026-12-21",
       "added": 4,
-      "published": 1,
+      "published": 2,
       "width": 2
+    },
+    {
+      "date": "2026-12-22",
+      "added": 0,
+      "published": 0,
+      "width": null
     }
   ],
   "companies": [
@@ -1689,7 +1689,7 @@
       "date": "2026-12-17",
       "company": "Neiry",
       "title": "Нейроинтерфейс Neiry представят на встрече о ритмах мозга в Москве",
-      "status": "new",
+      "status": "posted",
       "region": "RU",
       "url": "https://vestnik-uzao.ru/posts/5114",
       "id": "f2e5f50ad72d",
@@ -1698,7 +1698,7 @@
       "importance": 3,
       "event_type": "other",
       "category": "neurotech",
-      "posted_at": "",
+      "posted_at": "2026-12-21T16:23:19.474415+00:00",
       "dup_of": ""
     },
     {
