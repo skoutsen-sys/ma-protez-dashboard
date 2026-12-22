@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-21T23:00:06+00:00",
+  "generated_at": "2026-12-22T06:42:44+00:00",
   "totals": {
     "total": 369,
-    "new": 14,
-    "posted": 313,
+    "new": 13,
+    "posted": 314,
     "blocked": 40,
     "companies": 83
   },
@@ -13,7 +13,7 @@
     "max": 7
   },
   "added_30d": 76,
-  "published_30d": 71,
+  "published_30d": 72,
   "series": [
     {
       "date": "2026-11-23",
@@ -192,7 +192,7 @@
     {
       "date": "2026-12-22",
       "added": 0,
-      "published": 0,
+      "published": 1,
       "width": null
     }
   ],
@@ -1705,7 +1705,7 @@
       "date": "2026-12-17",
       "company": "UL Solutions",
       "title": "UL Solutions запустила программу сертификации экзоскелетов",
-      "status": "new",
+      "status": "posted",
       "region": "world",
       "url": "https://www.ul.com/news/ul-solutions-launches-certification-program-consumer-and-commercial-exoskeletons",
       "id": "455f2f58beb0",
@@ -1714,7 +1714,7 @@
       "importance": 3,
       "event_type": "product",
       "category": "exoskeleton",
-      "posted_at": "",
+      "posted_at": "2026-12-22T06:23:18.958649+00:00",
       "dup_of": ""
     },
     {
