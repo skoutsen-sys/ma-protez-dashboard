@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T15:52:12+00:00",
+  "generated_at": "2026-12-22T21:27:20+00:00",
   "totals": {
     "total": 369,
-    "new": 13,
-    "posted": 314,
+    "new": 12,
+    "posted": 315,
     "blocked": 40,
     "companies": 83
   },
@@ -12,15 +12,9 @@
     "mode": "auto",
     "max": 7
   },
-  "added_30d": 76,
-  "published_30d": 72,
+  "added_30d": 69,
+  "published_30d": 70,
   "series": [
-    {
-      "date": "2026-11-23",
-      "added": 7,
-      "published": 3,
-      "width": 1
-    },
     {
       "date": "2026-11-24",
       "added": 0,
@@ -192,7 +186,13 @@
     {
       "date": "2026-12-22",
       "added": 0,
-      "published": 1,
+      "published": 2,
+      "width": null
+    },
+    {
+      "date": "2026-12-23",
+      "added": 0,
+      "published": 0,
       "width": null
     }
   ],
@@ -1785,7 +1785,7 @@
       "date": "2026-12-16",
       "company": "Моторика",
       "title": "«Моторика» одобрила финансирование направления протезов ног в Индии",
-      "status": "new",
+      "status": "posted",
       "region": "RU",
       "url": "https://www.e-disclosure.ru/portal/event.aspx?EventId=9TNzvcAFikC7iKwL9s2bbw-B-B",
       "id": "b6f39826963e",
@@ -1794,7 +1794,7 @@
       "importance": 3,
       "event_type": "deal",
       "category": "prosthetics",
-      "posted_at": "",
+      "posted_at": "2026-12-22T16:23:18.224710+00:00",
       "dup_of": ""
     },
     {
