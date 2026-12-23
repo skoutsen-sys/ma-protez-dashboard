@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-23T02:18:12+00:00",
+  "generated_at": "2026-12-23T11:27:57+00:00",
   "totals": {
-    "total": 369,
-    "new": 12,
-    "posted": 315,
+    "total": 372,
+    "new": 14,
+    "posted": 316,
     "blocked": 40,
     "companies": 83
   },
   "width": {
-    "level": 2,
+    "level": 3,
     "mode": "auto",
     "max": 7
   },
-  "added_30d": 69,
-  "published_30d": 70,
+  "added_30d": 72,
+  "published_30d": 71,
   "series": [
     {
       "date": "2026-11-24",
@@ -191,9 +191,9 @@
     },
     {
       "date": "2026-12-23",
-      "added": 0,
-      "published": 0,
-      "width": null
+      "added": 3,
+      "published": 1,
+      "width": 2
     }
   ],
   "companies": [
@@ -1301,7 +1301,7 @@
       "size": "M",
       "owner": "Частная (АО)",
       "site": "cito-pro.ru",
-      "news_count": 6,
+      "news_count": 7,
       "story_count": 3
     },
     {
@@ -1606,6 +1606,38 @@
       "dup_of": ""
     },
     {
+      "date": "2026-12-22",
+      "company": "BionIT Labs",
+      "title": "BionIT Labs привлекла 6,7 млн евро на развитие бионических протезов кисти",
+      "status": "new",
+      "region": "world",
+      "url": "https://theroboticsmedia.com/article/bionit-labs-raises-e6-7m-series-a-bionic-hand",
+      "id": "11f71d2c7035",
+      "summary": "Итальянский разработчик протезов кисти объявил о привлечении 6,7 млн евро в раунде серии А. Средства планируется направить на развитие робототехники и сенсоров для протезов нового поколения, а также расширение бизнеса в Европе и США.",
+      "source": "theroboticsmedia.com",
+      "importance": 4,
+      "event_type": "deal",
+      "category": "prosthetics",
+      "posted_at": "",
+      "dup_of": ""
+    },
+    {
+      "date": "2026-12-22",
+      "company": "BrainRobotics",
+      "title": "BrainRobotics участвует в двух исследованиях протезирования с учётом мнения пользователей",
+      "status": "new",
+      "region": "world",
+      "url": "https://amputeenews.com/news/brainrobotics-kneuro-patient-perspective-studies-prosthetic-data/",
+      "id": "bd0416562cba",
+      "summary": "Одно исследование изучает работу коленного модуля Kneuro и приоритеты пользователей при выборе протеза. Другое посвящено отношению людей с ампутациями к сбору и передаче данных протезов; результаты пока не опубликованы.",
+      "source": "amputeenews.com",
+      "importance": 3,
+      "event_type": "clinical",
+      "category": "prosthetics",
+      "posted_at": "",
+      "dup_of": ""
+    },
+    {
       "date": "2026-12-19",
       "company": "World Research Forum / ICDPI-26 (организатор)",
       "title": "Международная конференция по инвалидности и инновациям в протезировании (Салцбург, 19–20 декабря 2026)",
@@ -1798,6 +1830,22 @@
       "dup_of": ""
     },
     {
+      "date": "2026-12-16",
+      "company": "АО «ЦИТО»",
+      "title": "В ЦИТО ветеран из Биробиджана осваивает профессию техника-протезиста",
+      "status": "new",
+      "region": "RU",
+      "url": "https://gorodnabire.ru/index.php/component/content/article/62939-veteran-svo-iz-birobidzhana-dmitrij-smirnov-osvaivaet-professiyu-tekhnika-protezista?catid=13",
+      "id": "015a00f11399",
+      "summary": "Дмитрий Смирнов проходит обучение в московском АО «ЦИТО» и учится изготавливать протезы. По его словам, собственный опыт ампутации помогает ему понимать потребности будущих пациентов.",
+      "source": "gorodnabire.ru",
+      "importance": 3,
+      "event_type": "other",
+      "category": "prosthetics",
+      "posted_at": "",
+      "dup_of": ""
+    },
+    {
       "date": "2026-12-15",
       "company": "Lifeward Ltd.",
       "title": "Lifeward приостановила продвижение реабилитационных дорожек в Евросоюзе",
@@ -1817,7 +1865,7 @@
       "date": "2026-12-15",
       "company": "Neuralink",
       "title": "Neuralink открыла набор в исследование мозгового импланта",
-      "status": "new",
+      "status": "posted",
       "region": "world",
       "url": "https://neuraport.com/neuralink-link-pivotal-study-first-site-miami/",
       "id": "14eb3f4ae32a",
@@ -1826,7 +1874,7 @@
       "importance": 4,
       "event_type": "clinical",
       "category": "neurotech",
-      "posted_at": "",
+      "posted_at": "2026-12-23T06:23:21.705370+00:00",
       "dup_of": ""
     },
     {
@@ -8593,7 +8641,7 @@
         },
         {
           "text": "Первая серийная модель — WHILL Model A — вышла в Японии в 2014 году, в США в 2015-м. Прототип компания дебютировала на Токийском автосалоне, сознательно выбрав автомобильную, а не медицинскую сцену. Вывод для отрасли: заход через автосалон — маркетинговый сигнал о новой категории «персональный электромобиль», который потом закрепился в модельном ряду WHILL для города и помещений.",
-          "status": "new"
+          "status": "posted"
         },
         {
           "text": "Инженерный акцент WHILL — на облегчении и оптимизации конструкции: компания применяла генеративный дизайн (в партнёрстве с Autodesk) для снижения массы шасси. Параллельно бренд развивает направление автономного и сервисного передвижения (MaaS-сценарии в аэропортах и общественных пространствах). Вывод для отрасли: WHILL двигает коляску в сторону умной мобильной платформы, а не статичного изделия.",
