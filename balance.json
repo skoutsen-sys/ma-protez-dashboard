@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T00:20:15+00:00",
+  "generated_at": "2026-12-24T08:50:27+00:00",
   "totals": {
     "total": 372,
-    "new": 13,
-    "posted": 317,
+    "new": 12,
+    "posted": 318,
     "blocked": 40,
     "companies": 83
   },
@@ -13,7 +13,7 @@
     "max": 7
   },
   "added_30d": 72,
-  "published_30d": 69,
+  "published_30d": 70,
   "series": [
     {
       "date": "2026-11-25",
@@ -192,7 +192,7 @@
     {
       "date": "2026-12-24",
       "added": 0,
-      "published": 0,
+      "published": 1,
       "width": null
     }
   ],
@@ -1625,7 +1625,7 @@
       "date": "2026-12-22",
       "company": "BrainRobotics",
       "title": "BrainRobotics участвует в двух исследованиях протезирования с учётом мнения пользователей",
-      "status": "new",
+      "status": "posted",
       "region": "world",
       "url": "https://amputeenews.com/news/brainrobotics-kneuro-patient-perspective-studies-prosthetic-data/",
       "id": "bd0416562cba",
@@ -1634,7 +1634,7 @@
       "importance": 3,
       "event_type": "clinical",
       "category": "prosthetics",
-      "posted_at": "",
+      "posted_at": "2026-12-24T06:23:22.059664+00:00",
       "dup_of": ""
     },
     {
@@ -8649,7 +8649,7 @@
         },
         {
           "text": "География масштабирования: Япония (2012), США (2013), затем Европа — представительство в Нидерландах (2018). Модель — прямые продажи персональных электромобилей плюс сервисные мобильные решения для транспортных хабов. Вывод для отрасли: WHILL строит международный бренд D2C-типа в сегменте, где исторически доминировали медицинские дистрибьюторы и тендерные закупки — это иной канал выхода к пользователю.",
-          "status": "new"
+          "status": "posted"
         }
       ]
     },
