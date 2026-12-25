@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T13:44:24+00:00",
+  "generated_at": "2026-12-25T19:49:46+00:00",
   "totals": {
     "total": 377,
-    "new": 15,
-    "posted": 320,
+    "new": 14,
+    "posted": 321,
     "blocked": 40,
     "companies": 83
   },
@@ -13,7 +13,7 @@
     "max": 7
   },
   "added_30d": 74,
-  "published_30d": 69,
+  "published_30d": 70,
   "series": [
     {
       "date": "2026-11-26",
@@ -192,7 +192,7 @@
     {
       "date": "2026-12-25",
       "added": 5,
-      "published": 1,
+      "published": 2,
       "width": 3
     }
   ],
@@ -1609,7 +1609,7 @@
       "date": "2026-12-24",
       "company": "Neuralink",
       "title": "Neuralink ожидает разрешения на первое испытание зрительного импланта Blindsight на человеке",
-      "status": "new",
+      "status": "posted",
       "region": "world",
       "url": "https://www.physicalainews.jp/en/news/neuralinks-blindsight-visual-bci-awaits-u-s-regulatory-approval-ahead-ee3539",
       "id": "b17f08107ffc",
@@ -1618,7 +1618,7 @@
       "importance": 3,
       "event_type": "rnd",
       "category": "neurotech",
-      "posted_at": "",
+      "posted_at": "2026-12-25T16:23:19.140565+00:00",
       "dup_of": ""
     },
     {
