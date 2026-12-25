@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T05:57:58+00:00",
+  "generated_at": "2026-12-25T13:44:24+00:00",
   "totals": {
-    "total": 372,
-    "new": 11,
-    "posted": 319,
+    "total": 377,
+    "new": 15,
+    "posted": 320,
     "blocked": 40,
     "companies": 83
   },
@@ -12,8 +12,8 @@
     "mode": "auto",
     "max": 7
   },
-  "added_30d": 69,
-  "published_30d": 68,
+  "added_30d": 74,
+  "published_30d": 69,
   "series": [
     {
       "date": "2026-11-26",
@@ -191,9 +191,9 @@
     },
     {
       "date": "2026-12-25",
-      "added": 0,
-      "published": 0,
-      "width": null
+      "added": 5,
+      "published": 1,
+      "width": 3
     }
   ],
   "companies": [
@@ -915,7 +915,7 @@
       "size": "L",
       "owner": "Частная",
       "site": "neuralink.com",
-      "news_count": 12,
+      "news_count": 14,
       "story_count": 6
     },
     {
@@ -1606,6 +1606,38 @@
       "dup_of": ""
     },
     {
+      "date": "2026-12-24",
+      "company": "Neuralink",
+      "title": "Neuralink ожидает разрешения на первое испытание зрительного импланта Blindsight на человеке",
+      "status": "new",
+      "region": "world",
+      "url": "https://www.physicalainews.jp/en/news/neuralinks-blindsight-visual-bci-awaits-u-s-regulatory-approval-ahead-ee3539",
+      "id": "b17f08107ffc",
+      "summary": "По сообщению издания Physical AI News, Илон Маск заявил о завершении подготовки к первой имплантации устройства Blindsight человеку. Проект направлен на восстановление зрительного восприятия посредством стимуляции мозга; разрешение регулятора ещё ожидается, а безопасность и эффективность у людей не подтверждены.",
+      "source": "physicalainews.jp",
+      "importance": 3,
+      "event_type": "rnd",
+      "category": "neurotech",
+      "posted_at": "",
+      "dup_of": ""
+    },
+    {
+      "date": "2026-12-23",
+      "company": "Neuralink",
+      "title": "Первый участник основного исследования Neuralink получил нейроимплант",
+      "status": "new",
+      "region": "world",
+      "url": "https://neuraport.com/neuralink-link-pivotal-study-first-participant/",
+      "id": "90714b71c44a",
+      "summary": "Neuralink сообщила об имплантации устройства первому участнику основного исследования LINK, предназначенного для людей с боковым амиотрофическим склерозом. Операцию провели специалисты Университета Майами; результаты применения импланта пока не опубликованы.",
+      "source": "neuraport.com",
+      "importance": 4,
+      "event_type": "clinical",
+      "category": "neurotech",
+      "posted_at": "",
+      "dup_of": ""
+    },
+    {
       "date": "2026-12-22",
       "company": "BionIT Labs",
       "title": "BionIT Labs привлекла 6,7 млн евро на развитие бионических протезов кисти",
@@ -1638,6 +1670,38 @@
       "dup_of": ""
     },
     {
+      "date": "2026-12-22",
+      "company": "Eqwal",
+      "title": "Eqwal приобрела немецкого производителя протезов и ортезов",
+      "status": "new",
+      "region": "world",
+      "url": "https://eqwalgroup.com/news/press-release-sanitaetshaus-otto-moeller-gmb-h/",
+      "id": "8b0fb00ef208",
+      "summary": "Eqwal приобрела Sanitätshaus Otto Möller, которая производит протезы и ортезы и поставляет реабилитационное оборудование. У компании 44 сотрудника, четыре представительства и собственная ортопедическая мастерская.",
+      "source": "eqwalgroup.com",
+      "importance": 3,
+      "event_type": "deal",
+      "category": "prosthetics",
+      "posted_at": "",
+      "dup_of": ""
+    },
+    {
+      "date": "2026-12-21",
+      "company": "ISPO",
+      "title": "Президент ISPO подвела итоги года и пригласила специалистов на всемирный конгресс",
+      "status": "new",
+      "region": "world",
+      "url": "https://www.ispoint.org/a-year-in-review-message-from-the-ispo-president/",
+      "id": "691ef6a1d3b9",
+      "summary": "Президент Международного общества протезирования и ортезирования Сандра Рамдиал назвала 21-й всемирный конгресс главным предстоящим событием организации. Он пройдет 22–25 марта 2027 года в Бангкоке и будет посвящен доступности вспомогательных технологий. ([ispoint.org](https://www.ispoint.org/a-year-in-review-message-from-the-ispo-president/))",
+      "source": "ispoint.org",
+      "importance": 3,
+      "event_type": "exhibition",
+      "category": "prosthetics",
+      "posted_at": "",
+      "dup_of": ""
+    },
+    {
       "date": "2026-12-19",
       "company": "World Research Forum / ICDPI-26 (организатор)",
       "title": "Международная конференция по инвалидности и инновациям в протезировании (Салцбург, 19–20 декабря 2026)",
@@ -1651,6 +1715,22 @@
       "event_type": "other",
       "category": "prosthetics",
       "posted_at": "2026-11-09T09:53:08.892092+00:00",
+      "dup_of": ""
+    },
+    {
+      "date": "2026-12-18",
+      "company": "Сколиолоджик",
+      "title": "Врач Сколиолоджик ответил на вопросы о зимнем спорте при сколиозе",
+      "status": "new",
+      "region": "RU",
+      "url": "https://tg.me/scoliologic_ru",
+      "id": "6dd155204174",
+      "summary": "Врач травматолог-ортопед Игнатий Редченко рассказал о зимних развлечениях и использовании корсета при сколиозе. Специалист предостерёг от катания на ватрушках из-за риска компрессионных переломов позвоночника.",
+      "source": "tg.me",
+      "importance": 3,
+      "event_type": "other",
+      "category": "orthoses",
+      "posted_at": "",
       "dup_of": ""
     },
     {
@@ -1849,7 +1929,7 @@
       "date": "2026-12-15",
       "company": "Lifeward Ltd.",
       "title": "Lifeward приостановила продвижение реабилитационных дорожек в Евросоюзе",
-      "status": "new",
+      "status": "posted",
       "region": "world",
       "url": "https://s6y.io/c/lfwd/0001178913-26-005727/zk2636641.htm",
       "id": "f6de3f4c6a2a",
@@ -1858,7 +1938,7 @@
       "importance": 3,
       "event_type": "regulatory",
       "category": "other",
-      "posted_at": "",
+      "posted_at": "2026-12-25T06:23:14.980153+00:00",
       "dup_of": ""
     },
     {
@@ -9111,11 +9191,11 @@
         },
         {
           "text": "Технологическая суть Genny. Первые версии строились на официальном партнёрстве с Segway: самобалансирующаяся двухколёсная база даёт и тягу, и равновесие, а управление идёт наклоном корпуса — руки свободны. Со временем Genny Factory довела технологию до собственной: сегодня это 6 патентов и полностью своя платформа баланса. Классический путь — старт на чужой технологии, затем собственная интеллектуальная собственность.",
-          "status": "new"
+          "status": "posted"
         },
         {
           "text": "Позиционирование Genny — принципиально не «медицинское». Швейцарская инженерия, итальянский дизайн, премиальная подача: коляска как lifestyle-устройство, а не средство реабилитации. Это другой сегмент рынка и другая маржа — Genny конкурирует не ценой, а статусом и проходимостью: лестницы, бордюры и пересечённая местность двухколёсной базе даются легче, чем классическому креслу.",
-          "status": "new"
+          "status": "posted"
         },
         {
           "text": "Продуктовая линейка Genny в 2026 — семейство Genny Zero: три модели (Zero, Zero Plus, Zero Advance) на одной балансирующей платформе, но с разной подвеской и оснащением. Появилась цифровая начинка: Bluetooth 5.0 для бесконтактной разблокировки, GPS/GSM-трекинг, спутниковая сигнализация и облачный «чёрный ящик». Коляска движется в сторону connected-устройства.",
