@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:49:46+00:00",
+  "generated_at": "2026-12-25T23:58:29+00:00",
   "totals": {
     "total": 377,
     "new": 14,
@@ -13,14 +13,8 @@
     "max": 7
   },
   "added_30d": 74,
-  "published_30d": 70,
+  "published_30d": 68,
   "series": [
-    {
-      "date": "2026-11-26",
-      "added": 0,
-      "published": 2,
-      "width": null
-    },
     {
       "date": "2026-11-27",
       "added": 11,
@@ -194,6 +188,12 @@
       "added": 5,
       "published": 2,
       "width": 3
+    },
+    {
+      "date": "2026-12-26",
+      "added": 0,
+      "published": 0,
+      "width": null
     }
   ],
   "companies": [
