@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T05:42:57+00:00",
+  "generated_at": "2026-12-27T13:14:30+00:00",
   "totals": {
-    "total": 377,
-    "new": 12,
-    "posted": 323,
+    "total": 381,
+    "new": 15,
+    "posted": 324,
     "blocked": 40,
     "companies": 83
   },
@@ -12,8 +12,8 @@
     "mode": "auto",
     "max": 7
   },
-  "added_30d": 63,
-  "published_30d": 67,
+  "added_30d": 67,
+  "published_30d": 68,
   "series": [
     {
       "date": "2026-11-28",
@@ -191,9 +191,9 @@
     },
     {
       "date": "2026-12-27",
-      "added": 0,
-      "published": 0,
-      "width": null
+      "added": 4,
+      "published": 1,
+      "width": 3
     }
   ],
   "companies": [
@@ -482,7 +482,7 @@
       "size": "S",
       "owner": "Частная (VC)",
       "site": "aetherbiomedical.com",
-      "news_count": 1,
+      "news_count": 2,
       "story_count": 5
     },
     {
@@ -915,7 +915,7 @@
       "size": "L",
       "owner": "Частная",
       "site": "neuralink.com",
-      "news_count": 14,
+      "news_count": 15,
       "story_count": 6
     },
     {
@@ -1622,6 +1622,22 @@
       "dup_of": ""
     },
     {
+      "date": "2026-12-24",
+      "company": "Бионика 2.0",
+      "title": "В России пациент с остеоинтеграцией обоих бёдер пошёл на протезах",
+      "status": "new",
+      "region": "RU",
+      "url": "https://www.rbc.ru/life/news/6b2cf81094bc948bfc61793b",
+      "id": "1ee984586f37",
+      "summary": "Специалисты «Бионики 2.0» и клиники имени Н. И. Пирогова СПбГУ сообщили о первом в России случае ходьбы на протезах после остеоинтеграции обоих бёдер. Импланты установили в ноябре, после чего пациент прошёл начальную реабилитацию.",
+      "source": "rbc.ru",
+      "importance": 4,
+      "event_type": "clinical",
+      "category": "prosthetics",
+      "posted_at": "",
+      "dup_of": ""
+    },
+    {
       "date": "2026-12-23",
       "company": "Neuralink",
       "title": "Первый участник основного исследования Neuralink получил нейроимплант",
@@ -1635,6 +1651,22 @@
       "event_type": "clinical",
       "category": "neurotech",
       "posted_at": "2026-12-26T06:23:17.962580+00:00",
+      "dup_of": ""
+    },
+    {
+      "date": "2026-12-23",
+      "company": "Neuralink",
+      "title": "Neuralink установила имплант первому участнику исследования LINK",
+      "status": "new",
+      "region": "world",
+      "url": "https://neuralink.com/updates/neuralink-completes-first-surgery-of-link-pivotal-study/",
+      "id": "9613665bcecb",
+      "summary": "Первый участник базового клинического исследования LINK получил имплант Neuralink. В исследовании с участием людей с боковым амиотрофическим склерозом компания изучит, как управление компьютером с помощью нейроинтерфейса может поддержать их самостоятельность.",
+      "source": "neuralink.com",
+      "importance": 4,
+      "event_type": "clinical",
+      "category": "neurotech",
+      "posted_at": "",
       "dup_of": ""
     },
     {
@@ -1689,7 +1721,7 @@
       "date": "2026-12-21",
       "company": "ISPO",
       "title": "Президент ISPO подвела итоги года и пригласила специалистов на всемирный конгресс",
-      "status": "new",
+      "status": "posted",
       "region": "world",
       "url": "https://www.ispoint.org/a-year-in-review-message-from-the-ispo-president/",
       "id": "691ef6a1d3b9",
@@ -1697,6 +1729,38 @@
       "source": "ispoint.org",
       "importance": 3,
       "event_type": "exhibition",
+      "category": "prosthetics",
+      "posted_at": "2026-12-27T06:23:20.245354+00:00",
+      "dup_of": ""
+    },
+    {
+      "date": "2026-12-21",
+      "company": "Aether Biomedical",
+      "title": "Aether Biomedical рассказала о преобразовании мышечных сигналов для управления протезом",
+      "status": "new",
+      "region": "world",
+      "url": "https://www.aetherbiomedical.com/blog/how-aether-myosense-converts-muscle-signals",
+      "id": "2d606eaaf2b7",
+      "summary": "Компания опубликовала разбор работы электродной системы Aether MyoSense, которая преобразует сигналы сокращающихся мышц в команды для протеза. Система имеет два независимых канала и совместима с протезами кисти Zeus.",
+      "source": "aetherbiomedical.com",
+      "importance": 3,
+      "event_type": "other",
+      "category": "prosthetics",
+      "posted_at": "",
+      "dup_of": ""
+    },
+    {
+      "date": "2026-12-21",
+      "company": "ARMOCK Kenya",
+      "title": "ARMOCK Kenya и The Hand Project проводят бесплатное протезирование в Кении",
+      "status": "new",
+      "region": "world",
+      "url": "https://imeacpo.com/2026/12/21/armock-kenya-hand-project-upper-limb-prosthetics-camp/",
+      "id": "0a0b0e210da9",
+      "summary": "Организации проводят с 14 по 23 декабря выездную программу протезирования рук в трёх округах Кении. Участникам предоставляют косметический и механический протезы, приспособление для повседневных задач, обучение и психологическую поддержку.",
+      "source": "imeacpo.com",
+      "importance": 3,
+      "event_type": "partnership",
       "category": "prosthetics",
       "posted_at": "",
       "dup_of": ""
@@ -9207,7 +9271,7 @@
         },
         {
           "text": "Итог по Genny. Нишевый, но идейно важный игрок: показывает, что коляска может быть не «медизделием», а желанным технологичным продуктом. Ограничение — высокая цена и узкая аудитория активных пользователей; по масштабу не сравнить с Permobil или Sunrise Medical. Но именно такие компании двигают само восприятие мобильности в отрасли.",
-          "status": "new"
+          "status": "posted"
         }
       ]
     },
