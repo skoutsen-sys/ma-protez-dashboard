@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-27T23:51:15+00:00",
+  "generated_at": "2026-12-28T06:28:12+00:00",
   "totals": {
     "total": 381,
-    "new": 14,
-    "posted": 325,
-    "blocked": 40,
+    "new": 12,
+    "posted": 326,
+    "blocked": 41,
     "companies": 83
   },
   "width": {
@@ -13,7 +13,7 @@
     "max": 7
   },
   "added_30d": 67,
-  "published_30d": 66,
+  "published_30d": 67,
   "series": [
     {
       "date": "2026-11-29",
@@ -192,7 +192,7 @@
     {
       "date": "2026-12-28",
       "added": 0,
-      "published": 0,
+      "published": 1,
       "width": null
     }
   ],
@@ -1657,7 +1657,7 @@
       "date": "2026-12-23",
       "company": "Neuralink",
       "title": "Neuralink установила имплант первому участнику исследования LINK",
-      "status": "new",
+      "status": "blocked",
       "region": "world",
       "url": "https://neuralink.com/updates/neuralink-completes-first-surgery-of-link-pivotal-study/",
       "id": "9613665bcecb",
@@ -1667,7 +1667,7 @@
       "event_type": "clinical",
       "category": "neurotech",
       "posted_at": "",
-      "dup_of": ""
+      "dup_of": "90714b71c44a"
     },
     {
       "date": "2026-12-22",
@@ -1737,7 +1737,7 @@
       "date": "2026-12-21",
       "company": "Aether Biomedical",
       "title": "Aether Biomedical рассказала о преобразовании мышечных сигналов для управления протезом",
-      "status": "new",
+      "status": "posted",
       "region": "world",
       "url": "https://www.aetherbiomedical.com/blog/how-aether-myosense-converts-muscle-signals",
       "id": "2d606eaaf2b7",
@@ -1746,7 +1746,7 @@
       "importance": 3,
       "event_type": "other",
       "category": "prosthetics",
-      "posted_at": "",
+      "posted_at": "2026-12-28T06:23:20.748638+00:00",
       "dup_of": ""
     },
     {
