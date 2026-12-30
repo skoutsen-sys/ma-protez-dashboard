@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-30T02:41:02+00:00",
+  "generated_at": "2026-12-30T11:52:07+00:00",
   "totals": {
     "total": 383,
-    "new": 11,
-    "posted": 329,
-    "blocked": 41,
+    "new": 8,
+    "posted": 330,
+    "blocked": 43,
     "companies": 83
   },
   "width": {
@@ -13,7 +13,7 @@
     "max": 7
   },
   "added_30d": 61,
-  "published_30d": 63,
+  "published_30d": 64,
   "series": [
     {
       "date": "2026-12-01",
@@ -192,7 +192,7 @@
     {
       "date": "2026-12-30",
       "added": 0,
-      "published": 0,
+      "published": 1,
       "width": null
     }
   ],
@@ -1737,7 +1737,7 @@
       "date": "2026-12-22",
       "company": "Neuralink",
       "title": "Илон Маск заявил о готовности импланта Neuralink к первому испытанию на человеке",
-      "status": "new",
+      "status": "blocked",
       "region": "world",
       "url": "https://mereja.tech/neuralink-blindsight-ready-first-human-implant-fda-approval/",
       "id": "a41c900e19d5",
@@ -1747,7 +1747,7 @@
       "event_type": "other",
       "category": "neurotech",
       "posted_at": "",
-      "dup_of": ""
+      "dup_of": "b17f08107ffc"
     },
     {
       "date": "2026-12-21",
@@ -2073,7 +2073,7 @@
       "date": "2026-12-12",
       "company": "Ottobock",
       "title": "Имплантированные электроды испытывают для управления протезом руки",
-      "status": "new",
+      "status": "blocked",
       "region": "world",
       "url": "https://imeacpo.com/2026/12/12/implanted-electrodes-prosthetic-control-vienna/",
       "id": "66ab322c9dde",
@@ -2083,7 +2083,7 @@
       "event_type": "clinical",
       "category": "neurotech",
       "posted_at": "",
-      "dup_of": ""
+      "dup_of": "8a14480fea48"
     },
     {
       "date": "2026-12-11",
@@ -6425,7 +6425,7 @@
       "date": "2026-08-20",
       "company": "Анатомика",
       "title": "«Анатомика» запустила в Татарстане производство эндопротезов тазобедренного сустава полного цикла",
-      "status": "new",
+      "status": "posted",
       "region": "RU",
       "url": "https://investfuture.ru/articles/anatomika-zapustila-v-tatarstane-proizvodstvo-endoprotezov-polnogo-tsikla-37651324",
       "id": "f50281696239",
@@ -6434,7 +6434,7 @@
       "importance": 3,
       "event_type": "product",
       "category": "endoprosthesis",
-      "posted_at": "",
+      "posted_at": "2026-12-30T06:23:21.695398+00:00",
       "dup_of": ""
     },
     {
@@ -8835,7 +8835,7 @@
       "posts": [
         {
           "text": "Разбираем Zimmer Biomet — одного из мировых лидеров эндопротезирования суставов. США, штаб-квартира в Уорсо, Индиана; публичная компания на NYSE под тикером ZBH. Исток — 1927 год: Джастин О. Зиммер, бывший сейлз-менеджер DePuy, основал собственную ортопедическую фирму (начинал с алюминиевых шин). Вывод для отрасли: это смежник протезирования со стороны имплантологии — здесь протез не внешний, а вживляемый, но R&D-логика и биомеханика суставов пересекаются.",
-          "status": "new"
+          "status": "posted"
         },
         {
           "text": "Ранняя веха: первый тазобедренный протез Zimmer выпустила в 1951 году, войдя в имплантологию суставов. В 1972 году компанию приобрела Bristol-Myers Squibb, дав капитал для международной экспансии и разработки систем тотального эндопротезирования колена. Вывод для отрасли: восхождение Zimmer шло через доступ к большому фарм-капиталу — типичный путь консолидации ортопедического рынка XX века.",
