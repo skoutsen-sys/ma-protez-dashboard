@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T23:35:40+00:00",
+  "generated_at": "2027-01-01T06:51:32+00:00",
   "totals": {
     "total": 389,
-    "new": 9,
-    "posted": 331,
+    "new": 8,
+    "posted": 332,
     "blocked": 47,
     "companies": 83
   },
@@ -13,7 +13,7 @@
     "max": 7
   },
   "added_30d": 64,
-  "published_30d": 59,
+  "published_30d": 60,
   "series": [
     {
       "date": "2026-12-03",
@@ -192,7 +192,7 @@
     {
       "date": "2027-01-01",
       "added": 0,
-      "published": 0,
+      "published": 1,
       "width": null
     }
   ],
@@ -1609,7 +1609,7 @@
       "date": "2026-12-30",
       "company": "Моторика",
       "title": "«Моторика» приобрела реабилитационный центр в Ставрополе",
-      "status": "new",
+      "status": "posted",
       "region": "RU",
       "url": "https://rb.ru/news/proizvoditel-protezov-motorika-kupil-reabilitacionnyj-centr-v-stavropole-summa-sdelki-mogla-prevysit-600-mln/",
       "id": "8e4b0fdbd568",
@@ -1618,7 +1618,7 @@
       "importance": 4,
       "event_type": "deal",
       "category": "prosthetics",
-      "posted_at": "",
+      "posted_at": "2027-01-01T06:23:25.451203+00:00",
       "dup_of": ""
     },
     {
